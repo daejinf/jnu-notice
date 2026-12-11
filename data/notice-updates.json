@@ -1,5 +1,444 @@
 [
   {
+    "checkedAt": "2026-12-11T02:00:41.737Z",
+    "notices": [
+      {
+        "id": "convergence-major-1",
+        "title": "[공지] 기말고사 시험기간 302호, 402호 강의실, 스튜던트라운지 룸1,2 열람 공지",
+        "url": "https://cvg.jnu.ac.kr/bbs/cvg/405/1063654/artclView.do",
+        "author": "AI융합대학",
+        "date": "2026-12-11",
+        "views": 15,
+        "sourceType": "department",
+        "sourceName": "융합전공",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "physics-1",
+        "title": "[1/4~8]2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
+        "url": "https://physics.jnu.ac.kr/bbs/physics/2140/1063660/artclView.do",
+        "author": "물리학과",
+        "date": "2026-12-11",
+        "views": 7,
+        "sourceType": "department",
+        "sourceName": "물리학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "chemistry-2",
+        "title": "2027학년도 전기 박사 도약 장학 선발 계획 안내",
+        "url": "https://chem.jnu.ac.kr/bbs/chem/1472/1063677/artclView.do",
+        "author": "장미희",
+        "date": "2026-12-11",
+        "views": 3,
+        "sourceType": "department",
+        "sourceName": "화학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "architecture-1",
+        "title": "2027학년도 제1학기 휴학·복학 신청 안내",
+        "url": "https://archi.jnu.ac.kr/bbs/archi/1035/1063666/artclView.do",
+        "author": "건축학부",
+        "date": "2026-12-11",
+        "views": 2,
+        "sourceType": "department",
+        "sourceName": "건축학부",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "chemistry-1",
+        "title": "전남대학교 앵커사업단 「커뮤니버시티 AI 공모전」 개최 안내",
+        "url": "https://chem.jnu.ac.kr/bbs/chem/1013/1063679/artclView.do",
+        "author": "장미희",
+        "date": "2026-12-11",
+        "views": 2,
+        "sourceType": "department",
+        "sourceName": "화학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "biotech-1",
+        "title": "2027학년도 전기 박사 도약 장학 선발 계획",
+        "url": "https://bte.jnu.ac.kr/bbs/bte/1824/1063686/artclView.do",
+        "author": "허수진",
+        "date": "2026-12-11",
+        "views": 1,
+        "sourceType": "department",
+        "sourceName": "생물공학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "philosophy-1",
+        "title": "용봉캠퍼스 순간 정전 안내(2026.12.12.(토))",
+        "url": "http://philos.jnu.ac.kr/bbs/philos/2261/1063683/artclView.do",
+        "author": "철학과",
+        "date": "2026-12-11",
+        "views": 1,
+        "sourceType": "department",
+        "sourceName": "철학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "mathematics-1",
+        "title": "2026년 겨울방학 전남대학교 수학과 학부연구생 모집",
+        "url": "https://math.jnu.ac.kr/bbs/math/2076/1063668/artclView.do",
+        "author": "수학과",
+        "date": "2026-12-11",
+        "views": 1,
+        "sourceType": "department",
+        "sourceName": "수학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "physics-2",
+        "title": "2027학년도 제1학기 휴학·복학 신청 안내",
+        "url": "https://physics.jnu.ac.kr/bbs/physics/2140/1063657/artclView.do",
+        "author": "물리학과",
+        "date": "2026-12-11",
+        "views": 1,
+        "sourceType": "department",
+        "sourceName": "물리학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "1063654",
+        "title": "[공지] 기말고사 시험기간 302호, 402호 강의실, 스튜던트라운지 룸1,2 열람 공지",
+        "url": "https://cvg.jnu.ac.kr/bbs/cvg/405/1063654/artclView.do",
+        "author": "AI융합대학",
+        "date": "2026-12-11",
+        "views": 15,
+        "sourceType": "college",
+        "sourceName": "AI융합대학",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "148",
+        "title": "[공지] 기말고사 시험기간 302호, 402호 강의실, 스튜던트라운지 룸1,2 열람 공지 새글",
+        "url": "https://cvg.jnu.ac.kr/bbs/cvg/405/1063654/artclView.do",
+        "author": "AI융합대학",
+        "date": "2026-12-11",
+        "views": 15,
+        "sourceType": "college",
+        "sourceName": "AI융합대학",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "257",
+        "title": "[학사] 2026학년도 동계 계절학기 수강취소 안내",
+        "url": "https://ie.jnu.ac.kr/bbs/ie/3746/1063656/artclView.do",
+        "author": "박정음",
+        "date": "2026-12-11",
+        "views": 13,
+        "sourceType": "department",
+        "sourceName": "산업공학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "515",
+        "title": "2027학년도 제1학기 휴복학 신청 안내",
+        "url": "https://jnupa.jnu.ac.kr/bbs/jnupa/1731/1063664/artclView.do",
+        "author": "행정학과",
+        "date": "2026-12-11",
+        "views": 8,
+        "sourceType": "department",
+        "sourceName": "행정학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "1518",
+        "title": "2026학년도 의류학과 우수과제 공모전",
+        "url": "https://clothing.jnu.ac.kr/bbs/clothing/1006/1063655/artclView.do",
+        "author": "김하영",
+        "date": "2026-12-11",
+        "views": 8,
+        "sourceType": "department",
+        "sourceName": "의류학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "514",
+        "title": "2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
+        "url": "https://jnupa.jnu.ac.kr/bbs/jnupa/1731/1063663/artclView.do",
+        "author": "행정학과",
+        "date": "2026-12-11",
+        "views": 4,
+        "sourceType": "department",
+        "sourceName": "행정학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "27929",
+        "title": "[Event][2026년 토픽 완성! TOPIK II 대비반 수강생 모집]",
+        "url": "https://international.jnu.ac.kr/Board/Board.aspx?BoardID=4&Mode=View&PageNum=1&Key=&Value=&Cate=&Seq=27929",
+        "author": "국제협력과",
+        "date": "2026-12-11",
+        "views": 4,
+        "sourceType": "center",
+        "sourceName": "국제협력과",
+        "category": "기관 공지",
+        "isPinned": false
+      },
+      {
+        "id": "410",
+        "title": "[대학원] 2027학년도 전기 박사 도약 장학 신청_1/6까지",
+        "url": "https://resources.jnu.ac.kr/bbs/resources/1194/1063665/artclView.do",
+        "author": "최미진",
+        "date": "2026-12-11",
+        "views": 3,
+        "sourceType": "department",
+        "sourceName": "에너지자원공학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2017",
+        "title": "[일반대] 2027학년도 전기 박사 도약 장학 선발 계획 안내(~27.01.06.)",
+        "url": "https://eee.jnu.ac.kr/bbs/eee/1834/1063674/artclView.do",
+        "author": "김선경",
+        "date": "2026-12-11",
+        "views": 3,
+        "sourceType": "department",
+        "sourceName": "환경에너지공학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "6159",
+        "title": "2027학년도 1학기 학부 및 대학원 재입학 시행 공고",
+        "url": "https://archi.jnu.ac.kr/bbs/archi/1035/1063672/artclView.do",
+        "author": "건축학부",
+        "date": "2026-12-11",
+        "views": 2,
+        "sourceType": "department",
+        "sourceName": "건축학부",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2482",
+        "title": "2027학년도 1학기 휴학·복학 신청 안내",
+        "url": "https://french.jnu.ac.kr/bbs/french/2189/1063673/artclView.do",
+        "author": "불어불문학과",
+        "date": "2026-12-11",
+        "views": 2,
+        "sourceType": "department",
+        "sourceName": "불어불문학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "6160",
+        "title": "2027학년도 1학기 모집단위간이동(전과) 실시 안내",
+        "url": "https://archi.jnu.ac.kr/bbs/archi/1035/1063676/artclView.do",
+        "author": "건축학부",
+        "date": "2026-12-11",
+        "views": 1,
+        "sourceType": "department",
+        "sourceName": "건축학부",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "3030",
+        "title": "2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
+        "url": "https://history.jnu.ac.kr/bbs/history/1604/1063684/artclView.do",
+        "author": "이지민",
+        "date": "2026-12-11",
+        "views": 0,
+        "sourceType": "department",
+        "sourceName": "사학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "3029",
+        "title": "2027학년도 제1학기 휴학·복학 안내",
+        "url": "https://history.jnu.ac.kr/bbs/history/1604/1063669/artclView.do",
+        "author": "이지민",
+        "date": "2026-12-11",
+        "views": 0,
+        "sourceType": "department",
+        "sourceName": "사학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "mechanical-1",
+        "title": "[연구원 모집] 멀티스케일 유동제어연구실(지도교수: 박진수)",
+        "url": "https://mech.jnu.ac.kr/bbs/mech/2038/1063643/artclView.do",
+        "author": "최미진",
+        "date": "2026-12-10",
+        "views": 87,
+        "sourceType": "department",
+        "sourceName": "기계공학부",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "energy-resources-1",
+        "title": "2027학년도 제1학기 휴학·복학 신청 안내",
+        "url": "https://resources.jnu.ac.kr/bbs/resources/1194/1063622/artclView.do",
+        "author": "최미진",
+        "date": "2026-12-10",
+        "views": 8,
+        "sourceType": "department",
+        "sourceName": "에너지자원공학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "2526",
+        "title": "2026학년도 2학기 응원장학생 선발 안내",
+        "url": "https://geo.jnu.ac.kr/bbs/geo/1868/1063617/artclView.do",
+        "author": "윤이현",
+        "date": "2026-12-10",
+        "views": 36,
+        "sourceType": "department",
+        "sourceName": "지리학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2529",
+        "title": "[대학원] 2027학년도 전기 박사 도약 장학 신청 안내",
+        "url": "https://geo.jnu.ac.kr/bbs/geo/1868/1063621/artclView.do",
+        "author": "윤이현",
+        "date": "2026-12-10",
+        "views": 26,
+        "sourceType": "department",
+        "sourceName": "지리학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2528",
+        "title": "2027학년도 1학기 휴학·복학 신청 안내",
+        "url": "https://geo.jnu.ac.kr/bbs/geo/1868/1063620/artclView.do",
+        "author": "윤이현",
+        "date": "2026-12-10",
+        "views": 25,
+        "sourceType": "department",
+        "sourceName": "지리학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "777",
+        "title": "2027학년도 1학기 휴학·복학 신청 안내",
+        "url": "https://bigdata.jnu.ac.kr/bbs/bigdata/74/1063629/artclView.do",
+        "author": "빅데이터융합학과",
+        "date": "2026-12-10",
+        "views": 23,
+        "sourceType": "department",
+        "sourceName": "빅데이터융합학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "1729",
+        "title": "[대학원] 2026학년도 전기(2027.2.) 일반대학원 학위수여예정자 논문 발표회 자료집 및 링크",
+        "url": "https://educate.jnu.ac.kr/bbs/educate/2285/1063653/artclView.do",
+        "author": "교육학과",
+        "date": "2026-12-10",
+        "views": 22,
+        "sourceType": "department",
+        "sourceName": "교육학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2527",
+        "title": "2027학년도 1학기 학부 및 대학원 재입학 안내",
+        "url": "https://geo.jnu.ac.kr/bbs/geo/1868/1063619/artclView.do",
+        "author": "윤이현",
+        "date": "2026-12-10",
+        "views": 22,
+        "sourceType": "department",
+        "sourceName": "지리학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "1431",
+        "title": "2027학년도 1학기 휴학·복학 신청 안내",
+        "url": "https://stat.jnu.ac.kr/bbs/stat/1511/1063628/artclView.do",
+        "author": "통계학과",
+        "date": "2026-12-10",
+        "views": 18,
+        "sourceType": "department",
+        "sourceName": "통계학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "714",
+        "title": "2027학년도 제1학기 휴학·복학 신청 안내",
+        "url": "https://animalscience.jnu.ac.kr/bbs/animalscience/435/1063625/artclView.do",
+        "author": "동물자원학부",
+        "date": "2026-12-10",
+        "views": 12,
+        "sourceType": "department",
+        "sourceName": "동물자원학부",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "2172",
+        "title": "2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
+        "url": "https://china.jnu.ac.kr/bbs/china/1570/1063615/artclView.do",
+        "author": "중어중문학과",
+        "date": "2026-12-10",
+        "views": 7,
+        "sourceType": "department",
+        "sourceName": "중어중문학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "4112",
+        "title": "[진도군] 2027년 제47회 진도신비의바닷길축제 일정 및 AI 창작 노래 영상 공모전",
+        "url": "https://capd.jnu.ac.kr/Board/Board.aspx?BoardID=2&Mode=View&Seq=4112",
+        "author": "취업진로포털 공지사항",
+        "date": "2026-12-10",
+        "views": 0,
+        "sourceType": "center",
+        "sourceName": "취업진로포털 공지사항",
+        "category": "기관 공지",
+        "isPinned": false
+      },
+      {
+        "id": "4111",
+        "title": "[한국정신문화재단] 2027년 한국정신문화재단 제1회 계약직 직원 공개채용 공고",
+        "url": "https://capd.jnu.ac.kr/Board/Board.aspx?BoardID=2&Mode=View&Seq=4111",
+        "author": "취업진로포털 공지사항",
+        "date": "2026-12-10",
+        "views": 0,
+        "sourceType": "center",
+        "sourceName": "취업진로포털 공지사항",
+        "category": "기관 공지",
+        "isPinned": false
+      }
+    ],
+    "newNoticeCount": 36,
+    "totalNoticeCount": 7561
+  },
+  {
     "checkedAt": "2026-12-10T08:16:56.690Z",
     "notices": [
       {
@@ -411,18 +850,6 @@
         "isPinned": false
       },
       {
-        "id": "961",
-        "title": "2027학년도 제1학기 휴학,복학 신청 및 행정 사항 안내",
-        "url": "https://pharmacy.jnu.ac.kr/bbs/pharmacy/975/1063539/artclView.do",
-        "author": "약학부",
-        "date": "2026-12-10",
-        "views": 18,
-        "sourceType": "department",
-        "sourceName": "약학부",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
         "id": "710",
         "title": "전남대 황원영 교수 연구, 한국 양자과학의 대표성취 3선 중 하나로 소개",
         "url": "https://physicsedu.jnu.ac.kr/bbs/physicsedu/2307/1063488/artclView.do",
@@ -444,18 +871,6 @@
         "sourceType": "school",
         "sourceName": "전남대학교 본부",
         "category": "모집공고",
-        "isPinned": false
-      },
-      {
-        "id": "2208",
-        "title": "[학사] 2027학년도 제1학기 휴학·복학 신청",
-        "url": "https://fn.jnu.ac.kr/bbs/fn/1139/1063504/artclView.do",
-        "author": "식품영양과학부",
-        "date": "2026-12-10",
-        "views": 14,
-        "sourceType": "department",
-        "sourceName": "식품영양과학부",
-        "category": "공지사항",
         "isPinned": false
       },
       {
@@ -807,18 +1222,6 @@
         "isPinned": false
       },
       {
-        "id": "960",
-        "title": "2027학년도 1학기 대학원 재입학 실시 안내",
-        "url": "https://pharmacy.jnu.ac.kr/bbs/pharmacy/975/1063514/artclView.do",
-        "author": "약학부",
-        "date": "2026-12-10",
-        "views": 5,
-        "sourceType": "department",
-        "sourceName": "약학부",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
         "id": "1290",
         "title": "전남대학교 앵커사업단 「커뮤니버시티 AI 공모전」 개최 안내 새글",
         "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063481/artclView.do",
@@ -851,30 +1254,6 @@
         "views": 4,
         "sourceType": "department",
         "sourceName": "의류학과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1290",
-        "title": "전남대학교 앵커사업단 「커뮤니버시티 AI 공모전」 개최 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063481/artclView.do",
-        "author": "이지원",
-        "date": "2026-12-10",
-        "views": 4,
-        "sourceType": "department",
-        "sourceName": "수의예과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1290",
-        "title": "전남대학교 앵커사업단 「커뮤니버시티 AI 공모전」 개최 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063481/artclView.do",
-        "author": "이지원",
-        "date": "2026-12-10",
-        "views": 4,
-        "sourceType": "department",
-        "sourceName": "수의학과",
         "category": "공지사항",
         "isPinned": false
       },
@@ -1035,54 +1414,6 @@
         "isPinned": false
       },
       {
-        "id": "1292",
-        "title": "2027학년도 제1학기 휴학·복학 신청 및 행정 사항 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063563/artclView.do",
-        "author": "김은자",
-        "date": "2026-12-10",
-        "views": 1,
-        "sourceType": "department",
-        "sourceName": "수의예과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1291",
-        "title": "2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063560/artclView.do",
-        "author": "김은자",
-        "date": "2026-12-10",
-        "views": 1,
-        "sourceType": "department",
-        "sourceName": "수의예과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1292",
-        "title": "2027학년도 제1학기 휴학·복학 신청 및 행정 사항 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063563/artclView.do",
-        "author": "김은자",
-        "date": "2026-12-10",
-        "views": 1,
-        "sourceType": "department",
-        "sourceName": "수의학과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1291",
-        "title": "2027학년도 1학기 학부 및 대학원 재입학 실시 안내",
-        "url": "https://vetmed.jnu.ac.kr/bbs/vetmed/1874/1063560/artclView.do",
-        "author": "김은자",
-        "date": "2026-12-10",
-        "views": 1,
-        "sourceType": "department",
-        "sourceName": "수의학과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
         "id": "2770",
         "title": "2027학년도 제1학기 휴학·복학 신청 기간 안내",
         "url": "https://fineart.jnu.ac.kr/bbs/fineart/1009/1063521/artclView.do",
@@ -1239,7 +1570,7 @@
         "isPinned": false
       }
     ],
-    "newNoticeCount": 103,
+    "newNoticeCount": 94,
     "totalNoticeCount": 8187
   },
   {
@@ -21552,25 +21883,6 @@
     "checkedAt": "2026-11-01T14:16:14.462Z",
     "notices": [],
     "newNoticeCount": 0,
-    "totalNoticeCount": 8106
-  },
-  {
-    "checkedAt": "2026-11-01T06:51:44.582Z",
-    "notices": [
-      {
-        "id": "3962",
-        "title": "[재학생ㆍ졸업생] 2026학년도 취업성공스토리(취업성공수기) 공모 안내（＊한글문서 작성 필수）",
-        "url": "https://capd.jnu.ac.kr/Board/Board.aspx?BoardID=2&Mode=View&Seq=3962",
-        "author": "취업진로포털 공지사항",
-        "date": "2026-11-01",
-        "views": 0,
-        "sourceType": "center",
-        "sourceName": "취업진로포털 공지사항",
-        "category": "기관 공지",
-        "isPinned": true
-      }
-    ],
-    "newNoticeCount": 1,
     "totalNoticeCount": 8106
   }
 ]
