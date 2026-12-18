@@ -1,6 +1,6 @@
 ﻿import type { NoticeSourceType } from "@/types/notice";
 
-export type CollegeBoardEngine = "subview" | "xboard";
+export type CollegeBoardEngine = "subview" | "xboard" | "medicine-home";
 
 export type CollegeBoardConfig = {
   key: string;
@@ -44,7 +44,7 @@ export const collegeBoardConfigs: CollegeBoardConfig[] = [
   createCollegeConfig("veterinary", "수의과대학", "https://vetmed.jnu.ac.kr/vetmed/12818/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGdmV0bWVkJTJGMTg3NCUyRmFydGNsTGlzdC5kbyUzRg%3D%3D"),
   createCollegeConfig("pharmacy", "약학대학", "https://pharmacy.jnu.ac.kr/pharmacy/7190/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGcGhhcm1hY3klMkY5NzUlMkZhcnRjbExpc3QuZG8lM0Y%3D"),
   createCollegeConfig("arts", "예술대학", "https://arts.jnu.ac.kr/arts/12862/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGYXJ0cyUyRjIyMTUlMkZhcnRjbExpc3QuZG8lM0Y%3D"),
-  createCollegeConfig("medicine", "의과대학", "https://medicine.jnu.ac.kr/xboard/board.php?tbnum=21", "xboard"),
+  createCollegeConfig("medicine", "의과대학", "https://medicine.jnu.ac.kr/", "medicine-home"),
   createCollegeConfig("humanities", "인문대학", "https://human.jnu.ac.kr/human/15014/subview.do"),
   createCollegeConfig("naturalSciences", "자연과학대학", "https://natural.jnu.ac.kr/natural/14487/subview.do"),
   createCollegeConfig("aiConvergence", "AI융합대학", "https://cvg.jnu.ac.kr/cvg/3608/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY3ZnJTJGNDA1JTJGYXJ0Y2xMaXN0LmRvJTNG"),

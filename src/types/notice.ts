@@ -42,7 +42,7 @@ export type NoticeCheckSnapshot = {
   totalNoticeCount: number;
 };
 
-export type DepartmentParserType = "subview-bbs" | "xboard";
+export type DepartmentParserType = "subview-bbs" | "xboard" | "medicine-home";
 
 export type NoticePreferences = {
   schoolCategoryKeys: string[];

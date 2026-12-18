@@ -6,6 +6,7 @@ import { getDepartmentParser } from "@/features/notices/lib/parserFactory";
 
 type FetchDepartmentNoticesOptions = {
   fetchImpl?: typeof fetch;
+  onSourceError?: (sourceName: string) => void;
   maxPages?: number;
 };
 
@@ -32,6 +33,7 @@ export async function fetchMultipleDepartmentNotices(
     try {
       return await fetchDepartmentNotices(department, options);
     } catch (error) {
+      options.onSourceError?.(department.department);
       console.error(`[notice-fetch] ${department.department}`, error);
       return [] as Notice[];
     }

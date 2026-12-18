@@ -107,8 +107,8 @@ export const departmentConfigs: DepartmentConfig[] = [
   createDepartmentConfig("korean-music", "예술대학", "국악학과", "https://koreanmusic.jnu.ac.kr/koreanmusic/14242/subview.do", "https://koreanmusic.jnu.ac.kr/koreanmusic/14242/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yZWFubXVzaWMlMkYxMjI0JTJGYXJ0Y2xMaXN0LmRvJTNG"),
   createDepartmentConfig("design", "예술대학", "디자인학과", "https://design.jnu.ac.kr/design/9252/subview.do", "https://design.jnu.ac.kr/design/9252/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZGVzaWduJTJGMTAwNyUyRmFydGNsTGlzdC5kbyUzRg%3D%3D"),
 
-  createDepartmentConfig("pre-med", "의과대학", "의예과", "https://medicine.jnu.ac.kr/xboard/board.php?tbnum=21", "https://medicine.jnu.ac.kr/xboard/board.php?tbnum=21", "xboard"),
-  createDepartmentConfig("medicine", "의과대학", "의학과", "https://medicine.jnu.ac.kr/xboard/board.php?tbnum=21", "https://medicine.jnu.ac.kr/xboard/board.php?tbnum=21", "xboard"),
+  createDepartmentConfig("pre-med", "의과대학", "의예과", "https://medicine.jnu.ac.kr/", "https://medicine.jnu.ac.kr/", "medicine-home"),
+  createDepartmentConfig("medicine", "의과대학", "의학과", "https://medicine.jnu.ac.kr/", "https://medicine.jnu.ac.kr/", "medicine-home"),
 
   createDepartmentConfig("korean-lit", "인문대학", "국어국문학과", "https://korean.jnu.ac.kr/korean/14279/subview.do", "https://korean.jnu.ac.kr/korean/14279/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa29yZWFuJTJGMTYzNyUyRmFydGNsTGlzdC5kbyUzRg%3D%3D"),
   createDepartmentConfig("english-lit", "인문대학", "영어영문학과", "https://ell.jnu.ac.kr/ell/14392/subview.do", "https://ell.jnu.ac.kr/ell/14392/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZWxsJTJGMTU5MiUyRmFydGNsTGlzdC5kbyUzRg%3D%3D"),

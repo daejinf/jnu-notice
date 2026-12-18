@@ -1,4 +1,5 @@
-﻿import type { Notice } from "@/types/notice";
+﻿import { setTimeout as delay } from "node:timers/promises";
+import type { NoticeSourceType } from "@/types/notice";
 import { enabledCenterBoardConfigs } from "@/features/notices/config/centerBoards";
 import { schoolBoardAllCategory } from "@/features/notices/config/schoolBoardCategories";
 import { enabledCollegeBoardConfigs } from "@/features/notices/config/collegeBoards";
@@ -10,37 +11,62 @@ import { fetchSchoolBoardNotices } from "@/features/notices/lib/fetchSchoolBoard
 import { dedupeNotices, sortNoticesByDate } from "@/features/notices/lib/sortNotices";
 import { findNewNotices } from "@/features/notices/server/noticeDiff";
 import { saveNoticeCheckSnapshot } from "@/features/notices/server/noticeCheckSnapshot";
-import { loadStoredNotices, saveFeedNotices, saveNotices } from "@/features/notices/server/noticeStorage";
+import { loadFeedNotices, loadStoredNotices, saveFeedNotices, saveNotices } from "@/features/notices/server/noticeStorage";
 import { appendNoticeUpdateSnapshot, filterFreshNotices } from "@/features/notices/server/noticeUpdateHistory";
 import { notifyNewNotices } from "@/features/notices/server/notifications";
 import { saveRecentHotNotices } from "@/features/notices/server/fetchTodayHotNotices";
 import { saveMyAlertsSnapshots } from "@/features/notices/server/myAlertsSnapshots";
 
-async function resolveNoticeGroup(
-  label: string,
-  task: Promise<Notice[]>,
-) {
-  try {
-    return await task;
-  } catch (error) {
-    console.error(`[notice-check] ${label} batch failed`, error);
-    return [] as Notice[];
-  }
-}
+export const fetchNoticePage: typeof fetch = async (url, init) => {
+  // Custom center parsers already set a deadline and retry via node:http.
+  if (init?.signal) return fetch(url, init);
 
-export async function runNoticeCheck() {
-  const [schoolNotices, collegeNotices, departmentNotices, centerNotices] = await Promise.all([
-    resolveNoticeGroup("school", fetchSchoolBoardNotices(schoolBoardAllCategory)),
-    resolveNoticeGroup("college", fetchMultipleCollegeBoardNotices(enabledCollegeBoardConfigs)),
-    resolveNoticeGroup("department", fetchMultipleDepartmentNotices(enabledDepartmentConfigs)),
-    resolveNoticeGroup("center", fetchMultipleCenterBoardNotices(enabledCenterBoardConfigs)),
+  const request = () => fetch(url, { ...init, signal: AbortSignal.timeout(15_000) });
+  try {
+    const response = await request();
+    if (![502, 503, 504].includes(response.status)) return response;
+    await response.body?.cancel();
+  } catch (error) {
+    if (!(error instanceof TypeError) && !(error instanceof Error && error.name === "TimeoutError")) {
+      throw error;
+    }
+  }
+  await delay(500);
+  return request();
+};
+
+export async function runNoticeCheck(fetchImpl = fetchNoticePage) {
+  const failedSources = new Set<string>();
+  const options = (type: NoticeSourceType) => ({
+    fetchImpl,
+    onSourceError: (name: string) => failedSources.add(`${type}:${name}`),
+  });
+  const groups = await Promise.all([
+    fetchSchoolBoardNotices(schoolBoardAllCategory, { fetchImpl }).catch((error) => {
+      failedSources.add(`school:${schoolBoardAllCategory.sourceName}`);
+      console.error("[notice-check] school batch failed", error);
+      return [];
+    }),
+    fetchMultipleCollegeBoardNotices(enabledCollegeBoardConfigs, options("college")),
+    fetchMultipleDepartmentNotices(enabledDepartmentConfigs, options("department")),
+    fetchMultipleCenterBoardNotices(enabledCenterBoardConfigs, options("center")),
   ]);
 
-  const currentNotices = sortNoticesByDate(
-    dedupeNotices([...schoolNotices, ...collegeNotices, ...departmentNotices, ...centerNotices]),
-  );
+  const fetched = dedupeNotices(groups.flat());
+  if (!fetched.length) {
+    throw new Error("No notices collected. Preserving the previous feed and check time.");
+  }
+
+  const previous = failedSources.size ? await loadFeedNotices() : null;
+  const retained = previous?.notices.filter((notice) =>
+    failedSources.has(`${notice.sourceType}:${notice.sourceName}`),
+  ) ?? [];
+  if (failedSources.size) {
+    console.warn(`::warning::${failedSources.size} sources failed. Retained ${retained.length} previous notices.`);
+  }
+  const currentNotices = sortNoticesByDate(dedupeNotices([...fetched, ...retained]));
   const storedNotices = await loadStoredNotices();
-  const discoveredNotices = findNewNotices(currentNotices, storedNotices);
+  const discoveredNotices = sortNoticesByDate(findNewNotices(fetched, storedNotices));
   const allKnownNotices = sortNoticesByDate(dedupeNotices([...currentNotices, ...storedNotices]));
   const checkedAt = new Date().toISOString();
   const newNotices = filterFreshNotices(discoveredNotices, checkedAt);

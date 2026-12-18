@@ -4,6 +4,7 @@ import type { CollegeBoardConfig } from "@/features/notices/config/collegeBoards
 import { dedupeNotices, sortNoticesByDate } from "@/features/notices/lib/sortNotices";
 import { mapWithConcurrency } from "@/features/notices/lib/concurrency";
 import { buildSubviewNoticeUrl } from "@/features/notices/lib/subviewUrl";
+import { fetchMedicineNotices } from "@/features/notices/lib/fetchMedicineNotices";
 
 const COLLEGE_BOARD_DEFAULT_MAX_PAGES = 5;
 
@@ -11,6 +12,7 @@ type FetchCollegeBoardNoticesOptions = {
   page?: number;
   maxPages?: number;
   fetchImpl?: typeof fetch;
+  onSourceError?: (sourceName: string) => void;
 };
 
 function cleanCellText(value: string) {
@@ -135,6 +137,9 @@ export async function fetchCollegeBoardNotices(
   }
 
   const fetchImpl = options.fetchImpl ?? fetch;
+  if (college.engine === "medicine-home") {
+    return options.page && options.page > 1 ? [] : fetchMedicineNotices(college, fetchImpl);
+  }
   const singlePage = options.page;
   const maxPages =
     singlePage ? 1 : options.maxPages ?? college.maxPages ?? COLLEGE_BOARD_DEFAULT_MAX_PAGES;
@@ -174,6 +179,7 @@ export async function fetchMultipleCollegeBoardNotices(
     try {
       return await fetchCollegeBoardNotices(college, options);
     } catch (error) {
+      options.onSourceError?.(college.sourceName);
       console.error(`[notice-fetch] ${college.sourceName}`, error);
       return [] as Notice[];
     }

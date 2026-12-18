@@ -21,6 +21,7 @@ type FetchCenterBoardNoticesOptions = {
   page?: number;
   maxPages?: number;
   fetchImpl?: typeof fetch;
+  onSourceError?: (sourceName: string) => void;
 };
 
 type GenericParserOptions = {
@@ -1102,6 +1103,7 @@ export async function fetchMultipleCenterBoardNotices(
     try {
       return await fetchCenterBoardNotices(center, options);
     } catch (error) {
+      options.onSourceError?.(center.sourceName);
       console.error(`[center-fetch] ${center.sourceName}`, error);
       return [] as Notice[];
     }
