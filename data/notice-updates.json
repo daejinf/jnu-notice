@@ -1,5 +1,11 @@
 [
   {
+    "checkedAt": "2026-12-19T19:49:24.054Z",
+    "notices": [],
+    "newNoticeCount": 0,
+    "totalNoticeCount": 8210
+  },
+  {
     "checkedAt": "2026-12-19T15:56:52.761Z",
     "notices": [],
     "newNoticeCount": 0,
@@ -21086,36 +21092,5 @@
     "notices": [],
     "newNoticeCount": 0,
     "totalNoticeCount": 8033
-  },
-  {
-    "checkedAt": "2026-11-06T17:29:17.275Z",
-    "notices": [
-      {
-        "id": "1411",
-        "title": "2026년 호남권 AX랩 지능형농업 데이터 활용 경진대회 안내 (~11.18까지 접수)",
-        "url": "https://stat.jnu.ac.kr/bbs/stat/1511/1060181/artclView.do",
-        "author": "통계학과",
-        "date": "2026-11-06",
-        "views": 18,
-        "sourceType": "department",
-        "sourceName": "통계학과",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "759",
-        "title": "2026년 호남권 AX랩 지능형농업 데이터 활용 경진대회 안내 (~11.18까지 접수)",
-        "url": "https://bigdata.jnu.ac.kr/bbs/bigdata/74/1060182/artclView.do",
-        "author": "빅데이터융합학과",
-        "date": "2026-11-06",
-        "views": 7,
-        "sourceType": "department",
-        "sourceName": "빅데이터융합학과",
-        "category": "공지사항",
-        "isPinned": false
-      }
-    ],
-    "newNoticeCount": 2,
-    "totalNoticeCount": 7685
   }
 ]
