@@ -1,15 +1,40 @@
 {
-  "checkedAt": "2026-12-18T23:54:46.617Z",
+  "checkedAt": "2026-12-19T05:01:50.821Z",
   "scopes": {
     "lightsailk@gmail.com": {
-      "notices": [],
-      "fetchedAt": "2026-12-18T23:54:46.617Z",
-      "totalCount": 0,
+      "notices": [
+        {
+          "id": "71374",
+          "title": "(재안내) '27년도 국가공무원 채용 대비 '공직적성역량강화 ...",
+          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71374",
+          "author": "진로취업지원실",
+          "date": "2026-12-19",
+          "views": 54,
+          "sourceType": "school",
+          "sourceName": "전남대학교 본부",
+          "category": "학사안내",
+          "isPinned": false
+        }
+      ],
+      "fetchedAt": "2026-12-19T05:01:50.821Z",
+      "totalCount": 1,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-10-29T07:41:21.327Z"
     },
     "passionate1114@gmail.com": {
       "notices": [
+        {
+          "id": "71374",
+          "title": "(재안내) '27년도 국가공무원 채용 대비 '공직적성역량강화 ...",
+          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71374",
+          "author": "진로취업지원실",
+          "date": "2026-12-19",
+          "views": 54,
+          "sourceType": "school",
+          "sourceName": "전남대학교 본부",
+          "category": "학사안내",
+          "isPinned": false
+        },
         {
           "id": "3849",
           "title": "[재맞고] 『2027 식약처 공인 HACCP 팀장과정』",
@@ -363,8 +388,8 @@
           "isPinned": false
         }
       ],
-      "fetchedAt": "2026-12-18T23:54:46.617Z",
-      "totalCount": 27,
+      "fetchedAt": "2026-12-19T05:01:50.821Z",
+      "totalCount": 28,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-05-24T06:27:01.584Z"
     }
