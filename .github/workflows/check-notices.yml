@@ -13,13 +13,18 @@ concurrency:
   group: check-notices-${{ github.ref }}
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   check-notices:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    outputs:
+      result: ${{ steps.collect.outputs.result }}
+    env:
+      NOTICE_ATTEMPT: initial
 
-    steps:
+    steps: &notice_steps
       - name: Checkout repository
         uses: actions/checkout@v5
 
@@ -33,10 +38,12 @@ jobs:
         run: npm ci
 
       - name: Test notice recovery
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && env.NOTICE_ATTEMPT == 'initial'
         run: node --import tsx --test scripts/checkNotices.test.ts
 
       - name: Run notice check
+        id: collect
+        timeout-minutes: 12
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           # Read notice-preferences.json from this checkout without a second GitHub API request.
@@ -44,6 +51,7 @@ jobs:
         run: npm run check:notices
 
       - name: Commit stored notices update
+        if: steps.collect.outputs.result == 'updated'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -53,3 +61,11 @@ jobs:
           # User state can change on the branch while boards are being collected.
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push
+
+  retry-notices:
+    needs: check-notices
+    if: needs.check-notices.outputs.result == 'retry'
+    runs-on: ubuntu-latest
+    env:
+      NOTICE_ATTEMPT: retry
+    steps: *notice_steps

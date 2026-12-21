@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
-import { mkdtemp, readdir, rm } from "node:fs/promises";
+import { spawnSync } from "node:child_process";
+import { mkdtemp, readdir, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test, type TestContext } from "node:test";
 import { enabledDepartmentConfigs } from "@/features/notices/config/departments";
-import { fetchNoticePage, runNoticeCheck } from "@/features/notices/server/runNoticeCheck";
+import { fetchNoticePage, NoticeNetworkOutage, runNoticeCheck } from "@/features/notices/server/runNoticeCheck";
+import { checkWithRecovery } from "./noticeRecovery";
 import { loadMyAlertsSnapshot } from "@/features/notices/server/myAlertsSnapshots";
 import { loadFeedNotices } from "@/features/notices/server/noticeStorage";
 import { writeJsonFile } from "@/features/notices/server/storagePath";
@@ -34,13 +36,70 @@ test("a connection timeout gets one retry with a fresh deadline", async (t) => {
   assert.notEqual(signals[0], signals[1]);
 });
 
-test("a complete outage leaves all snapshots untouched", async (t) => {
+test("empty HTML is still a failure and leaves all snapshots untouched", async (t) => {
   const dir = await isolateStorage(t);
+  process.env.NOTICE_ATTEMPT = "initial";
+  process.env.GITHUB_OUTPUT = join(dir, "output");
   t.mock.method(console, "error", () => {});
   await writeJsonFile("feed-notices.json", { checkedAt: "previous", notices: [] });
-  await assert.rejects(runNoticeCheck(async () => new Response("")), /No notices collected/);
+  await assert.rejects(checkWithRecovery(() => runNoticeCheck(async () => new Response(""))), /No notices collected/);
   assert.deepEqual(await readdir(dir), ["feed-notices.json"]);
   assert.equal((await loadFeedNotices())?.checkedAt, "previous");
+});
+
+test("all boards time out: CLI requests a fresh runner and exits even with a lingering handle", async (t) => {
+  const dir = await isolateStorage(t);
+  const output = join(dir, "output");
+  const child = spawnSync(process.execPath, ["--import", "tsx", "-e", `
+    global.fetch = async () => {
+      throw new TypeError("fetch failed", { cause: { code: "UND_ERR_CONNECT_TIMEOUT" } });
+    };
+    const abort = () => {
+      throw new Error("aborted", { cause: new DOMException("deadline", "TimeoutError") });
+    };
+    require("node:http").request = require("node:https").request = abort;
+    // Skip the per-page backoff across 15 batches, keeping the CLI's real exit timer.
+    require("node:timers/promises").setTimeout = async () => {};
+    require("node:module").syncBuiltinESMExports();
+    setInterval(() => {}, 900000);
+    require("./scripts/checkNotices.ts");
+  `], {
+    env: { ...process.env, NOTICE_ATTEMPT: "initial", GITHUB_OUTPUT: output },
+    encoding: "utf8",
+    timeout: 15000,
+  });
+  assert.ifError(child.error);
+  assert.equal(child.status, 0, child.stderr.slice(-1000));
+  assert.match(child.stderr, /::warning::.*fresh runner/);
+  assert.deepEqual(await readdir(dir), ["output"]);
+  assert.equal(await readFile(output, "utf8"), "result=retry\n");
+});
+
+test("only a scheduled retry with a recent nonempty feed may skip a network outage", async (t) => {
+  const dir = await isolateStorage(t);
+  const warnings = t.mock.method(console, "warn", () => {});
+  process.env.NOTICE_ATTEMPT = "retry";
+  process.env.GITHUB_EVENT_NAME = "schedule";
+  const outage = async () => { throw new NoticeNetworkOutage("all timed out"); };
+  const recent = { checkedAt: new Date().toISOString(), notices: [{ id: "cached" }] };
+  await writeJsonFile("feed-notices.json", recent);
+  assert.equal(await checkWithRecovery(outage), "preserved");
+  assert.match(warnings.mock.calls[0].arguments[0], /::warning::.*No refresh/);
+  assert.deepEqual(await loadFeedNotices(), recent);
+  assert.deepEqual(await readdir(dir), ["feed-notices.json"]);
+  await assert.rejects(checkWithRecovery(async () => { throw new Error("write failed"); }), /write failed/);
+  process.env.GITHUB_EVENT_NAME = "workflow_dispatch";
+  await assert.rejects(checkWithRecovery(outage), NoticeNetworkOutage);
+  process.env.GITHUB_EVENT_NAME = "schedule";
+  for (const invalid of [
+    { ...recent, notices: [] },
+    { ...recent, checkedAt: "invalid" },
+    { ...recent, checkedAt: new Date(Date.now() - 86_400_000).toISOString() },
+  ]) {
+    await writeJsonFile("feed-notices.json", invalid);
+    await assert.rejects(checkWithRecovery(outage), NoticeNetworkOutage);
+  }
+  assert.equal(await checkWithRecovery(async () => ({ currentNotices: [], newNotices: [] })), "updated");
 });
 
 test("retain only failed sources, read local preferences and never re-announce cached rows", async (t) => {

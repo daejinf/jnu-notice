@@ -21,7 +21,7 @@ type FetchCenterBoardNoticesOptions = {
   page?: number;
   maxPages?: number;
   fetchImpl?: typeof fetch;
-  onSourceError?: (sourceName: string) => void;
+  onSourceError?: (sourceName: string, error: unknown) => void;
 };
 
 type GenericParserOptions = {
@@ -79,7 +79,7 @@ function decodeHtmlBuffer(buffer: Buffer, contentType?: string | null) {
   }
 }
 
-function requestHtmlViaNode(url: string, redirectCount = 0, timeoutMs = REQUEST_TIMEOUT_MS): Promise<string> {
+function requestHtmlViaNode(url: string, redirectCount = 0, signal = AbortSignal.timeout(REQUEST_TIMEOUT_MS)): Promise<string> {
   return new Promise((resolve, reject) => {
     const target = new URL(url);
     const requester = target.protocol === "https:" ? httpsRequest : httpRequest;
@@ -87,6 +87,8 @@ function requestHtmlViaNode(url: string, redirectCount = 0, timeoutMs = REQUEST_
       target,
       {
         method: "GET",
+        // Bound DNS, connection, redirects and body reads with one deadline.
+        signal,
         headers: {
           "User-Agent": "Mozilla/5.0",
           Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -99,7 +101,7 @@ function requestHtmlViaNode(url: string, redirectCount = 0, timeoutMs = REQUEST_
 
         if (location && statusCode >= 300 && statusCode < 400 && redirectCount < 5) {
           response.resume();
-          requestHtmlViaNode(new URL(location, target).toString(), redirectCount + 1, timeoutMs)
+          requestHtmlViaNode(new URL(location, target).toString(), redirectCount + 1, signal)
             .then(resolve)
             .catch(reject);
           return;
@@ -112,6 +114,7 @@ function requestHtmlViaNode(url: string, redirectCount = 0, timeoutMs = REQUEST_
         }
 
         const chunks: Buffer[] = [];
+        response.on("error", reject);
         response.on("data", (chunk) => {
           chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
         });
@@ -120,10 +123,6 @@ function requestHtmlViaNode(url: string, redirectCount = 0, timeoutMs = REQUEST_
         });
       },
     );
-
-    req.setTimeout(timeoutMs, () => {
-      req.destroy(new Error("request timed out"));
-    });
 
     req.on("error", reject);
     req.end();
@@ -1103,7 +1102,7 @@ export async function fetchMultipleCenterBoardNotices(
     try {
       return await fetchCenterBoardNotices(center, options);
     } catch (error) {
-      options.onSourceError?.(center.sourceName);
+      options.onSourceError?.(center.sourceName, error);
       console.error(`[center-fetch] ${center.sourceName}`, error);
       return [] as Notice[];
     }

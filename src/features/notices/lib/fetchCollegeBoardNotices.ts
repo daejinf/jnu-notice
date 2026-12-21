@@ -12,7 +12,7 @@ type FetchCollegeBoardNoticesOptions = {
   page?: number;
   maxPages?: number;
   fetchImpl?: typeof fetch;
-  onSourceError?: (sourceName: string) => void;
+  onSourceError?: (sourceName: string, error: unknown) => void;
 };
 
 function cleanCellText(value: string) {
@@ -179,7 +179,7 @@ export async function fetchMultipleCollegeBoardNotices(
     try {
       return await fetchCollegeBoardNotices(college, options);
     } catch (error) {
-      options.onSourceError?.(college.sourceName);
+      options.onSourceError?.(college.sourceName, error);
       console.error(`[notice-fetch] ${college.sourceName}`, error);
       return [] as Notice[];
     }

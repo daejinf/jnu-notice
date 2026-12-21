@@ -35,15 +35,34 @@ export const fetchNoticePage: typeof fetch = async (url, init) => {
   return request();
 };
 
+export class NoticeNetworkOutage extends Error {}
+
+const networkCodes = new Set([
+  "UND_ERR_CONNECT_TIMEOUT", "UND_ERR_HEADERS_TIMEOUT", "UND_ERR_BODY_TIMEOUT",
+  "ETIMEDOUT", "ECONNRESET", "ECONNREFUSED", "EHOSTUNREACH", "ENETUNREACH", "EAI_AGAIN", "ENOTFOUND",
+]);
+
+function isNetworkFailure(error: unknown) {
+  // fetch wraps connection failures in TypeError. node:http wraps deadline expiry in AbortError.
+  return [error, error instanceof Error ? error.cause : undefined].some((cause) => {
+    const failure = cause as NodeJS.ErrnoException | undefined;
+    return failure?.name === "TimeoutError" || networkCodes.has(failure?.code ?? "");
+  });
+}
+
 export async function runNoticeCheck(fetchImpl = fetchNoticePage) {
   const failedSources = new Set<string>();
+  let networkFailures = 0;
   const options = (type: NoticeSourceType) => ({
     fetchImpl,
-    onSourceError: (name: string) => failedSources.add(`${type}:${name}`),
+    onSourceError(name: string, error: unknown) {
+      failedSources.add(`${type}:${name}`);
+      if (isNetworkFailure(error)) networkFailures++;
+    },
   });
   const groups = await Promise.all([
     fetchSchoolBoardNotices(schoolBoardAllCategory, { fetchImpl }).catch((error) => {
-      failedSources.add(`school:${schoolBoardAllCategory.sourceName}`);
+      options("school").onSourceError(schoolBoardAllCategory.sourceName, error);
       console.error("[notice-check] school batch failed", error);
       return [];
     }),
@@ -54,6 +73,11 @@ export async function runNoticeCheck(fetchImpl = fetchNoticePage) {
 
   const fetched = dedupeNotices(groups.flat());
   if (!fetched.length) {
+    const sourceCount = 1 + enabledCollegeBoardConfigs.length +
+      enabledDepartmentConfigs.length + enabledCenterBoardConfigs.length;
+    if (networkFailures === sourceCount) {
+      throw new NoticeNetworkOutage(`Network requests failed for all ${sourceCount} notice sources.`);
+    }
     throw new Error("No notices collected. Preserving the previous feed and check time.");
   }
 
