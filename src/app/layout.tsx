@@ -2,6 +2,8 @@
 import type { Metadata, Viewport } from "next";
 import { auth, signIn, signOut } from "@/auth";
 import { AppNavigation } from "@/components/ui/AppNavigation";
+import { NoticeRefresh } from "@/features/notices/components/NoticeRefresh";
+import { loadNoticeCheckSnapshot } from "@/features/notices/server/noticeCheckSnapshot";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -19,7 +21,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const session = await auth();
+  const [session, snapshot] = await Promise.all([auth(), loadNoticeCheckSnapshot()]);
 
   return (
     <html lang="ko">
@@ -76,7 +78,9 @@ export default async function RootLayout({
               </div>
             </div>
           </header>
-          <div className="pb-20 lg:pb-0">{children}</div>
+          <NoticeRefresh checkedAt={snapshot?.checkedAt ?? null}>
+            <div className="pb-20 lg:pb-0">{children}</div>
+          </NoticeRefresh>
         </div>
       </body>
     </html>

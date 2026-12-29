@@ -9,6 +9,7 @@ import { fetchNoticePage, NoticeNetworkOutage, runNoticeCheck } from "@/features
 import { checkWithRecovery } from "./noticeRecovery";
 import { loadMyAlertsSnapshot } from "@/features/notices/server/myAlertsSnapshots";
 import { loadFeedNotices } from "@/features/notices/server/noticeStorage";
+import { requestNoticeRefresh } from "@/features/notices/server/noticeRefresh";
 import { writeJsonFile } from "@/features/notices/server/storagePath";
 import type { Notice } from "@/types/notice";
 
@@ -22,6 +23,39 @@ async function isolateStorage(t: TestContext) {
   });
   return dir;
 }
+
+test("site visits request one collection only when both deployment and main are stale", async (t) => {
+  await isolateStorage(t);
+  const now = Date.parse("2026-12-29T01:30:00Z");
+  t.mock.timers.enable({ apis: ["Date"], now });
+  Object.assign(process.env, {
+    VERCEL_ENV: "preview",
+    GITHUB_STORAGE_REPOSITORY: "example/notices",
+    GITHUB_STORAGE_TOKEN: "test",
+  });
+  let latest = new Date(now).toISOString();
+  const stale = new Date(now - 30 * 60_000).toISOString();
+  const calls: string[] = [];
+  const network = t.mock.method(globalThis, "fetch", async (url: string, init: RequestInit) => {
+    calls.push(url);
+    return init.method === "POST" ? new Response(null, { status: 204 }) : Response.json({ checkedAt: latest });
+  });
+  await requestNoticeRefresh(stale);
+  process.env.VERCEL_ENV = "production";
+  await requestNoticeRefresh(new Date(now - 30 * 60_000 + 1).toISOString());
+  assert.equal(calls.length, 0);
+  await requestNoticeRefresh(stale);
+  assert.deepEqual(calls, ["https://api.github.com/repos/example/notices/contents/data/notice-check-snapshot.json"]);
+  latest = stale;
+  t.mock.timers.tick(10 * 60_000);
+  await Promise.all([requestNoticeRefresh(stale), requestNoticeRefresh(stale)]);
+  assert.equal(calls.length, 3);
+  assert.equal(calls[2], "https://api.github.com/repos/example/notices/dispatches");
+  const init = network.mock.calls[2].arguments[1];
+  assert.ok(init);
+  assert.equal(init.method, "POST");
+  assert.deepEqual(JSON.parse(String(init.body)), { event_type: "notice-feed-stale" });
+});
 
 test("a connection timeout gets one retry with a fresh deadline", async (t) => {
   const signals: AbortSignal[] = [];

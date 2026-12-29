@@ -26,6 +26,7 @@ import {
   buildScopedStorageKey,
 } from "@/features/notices/constants/storageKeys";
 import { useSelectedCategories } from "@/features/notices/hooks/useSelectedCategories";
+import { useNoticeVersion } from "@/features/notices/components/NoticeRefresh";
 import { NoticeDetailReader, NoticeRow, useResolvedNoticeTitles } from "@/features/notices/components/NoticeExplorer";
 import { joinCategoryQuery } from "@/features/notices/utils/format";
 import { getNoticeClientId } from "@/features/notices/utils/noticeClientState";
@@ -66,6 +67,7 @@ function matchesSearch(notice: Notice, query: string) {
 }
 
 export function NoticeWorkspace({ viewer }: { viewer: Viewer }) {
+  const noticeVersion = useNoticeVersion();
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -246,7 +248,7 @@ export function NoticeWorkspace({ viewer }: { viewer: Viewer }) {
     };
     void load();
     return () => controller.abort();
-  }, [accountHydrated, clientReady, requestKey, selectionsReady]);
+  }, [accountHydrated, clientReady, requestKey, selectionsReady, noticeVersion]);
 
   const readSet = useMemo(() => new Set(readIds), [readIds]);
   const bookmarkSet = useMemo(() => new Set(bookmarkIds), [bookmarkIds]);

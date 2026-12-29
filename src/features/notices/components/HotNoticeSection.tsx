@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useNoticeVersion } from "@/features/notices/components/NoticeRefresh";
 import {
   AppEmptyState,
   AppHeroSection,
@@ -269,6 +270,7 @@ export function HotNoticeSection({
   authenticated: boolean;
   globalHotRankings: HotNoticeRankings;
 }) {
+  const noticeVersion = useNoticeVersion();
   const schoolSelection = useSelectedCategories(selectableSchoolCategoryKeys, {
     storageKey: buildScopedStorageKey(SCHOOL_STORAGE_KEY, storageScope),
     defaultSelectedKeys: EMPTY_SELECTION,
@@ -362,6 +364,7 @@ export function HotNoticeSection({
     collegeSelection.selectedCategories,
     departmentSelection.selectedCategories,
     isReady,
+    noticeVersion,
     schoolSelection.selectedCategories,
   ]);
 

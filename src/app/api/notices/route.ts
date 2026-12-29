@@ -9,7 +9,7 @@ import type { Notice } from "@/types/notice";
 
 export const dynamic = "force-dynamic";
 
-const CACHE_CONTROL = "public, s-maxage=1800, stale-while-revalidate=300";
+const CACHE_CONTROL = "public, max-age=0, s-maxage=60";
 
 function parseKeys(searchParams: URLSearchParams, name: string) {
   return searchParams.get(name)?.split(",").filter(Boolean) ?? [];

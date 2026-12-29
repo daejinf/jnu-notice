@@ -179,6 +179,14 @@ npm run generate:department-configs
 
 ## 배포
 
+### 공지 자동 갱신
+
+GitHub Actions는 매시 12분과 42분에 수집을 예약합니다. 예약 실행이 지연되면 운영 사이트를 보고 있는 브라우저가 1분마다 확인하는 `/api/notice-check`에서 갱신을 요청합니다. 사이트와 GitHub 양쪽의 마지막 수집이 30분 이상 지난 경우에만 `notice-feed-stale` 이벤트를 보냅니다. 같은 서버에서는 10분간 재요청을 제한하고, 대기 중인 작업은 실행 직전에 최신 데이터를 확인합니다.
+
+Vercel 운영 환경의 기존 `GITHUB_STORAGE_REPOSITORY`와 `GITHUB_STORAGE_TOKEN`(Contents 쓰기 권한)을 사용합니다. 방문자가 없거나 해당 설정이 없으면 예약 실행만 동작합니다. 수집과 배포가 끝나면 열려 있는 화면도 갱신됩니다.
+
+### Vercel 설정
+
 이 프로젝트는 Vercel 배포를 기준으로 사용 중입니다.
 
 기본 흐름:
