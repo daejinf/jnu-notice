@@ -1,5 +1,11 @@
 [
   {
+    "checkedAt": "2026-12-29T15:26:52.756Z",
+    "notices": [],
+    "newNoticeCount": 0,
+    "totalNoticeCount": 8217
+  },
+  {
     "checkedAt": "2026-12-29T12:18:57.585Z",
     "notices": [],
     "newNoticeCount": 0,
@@ -19505,36 +19511,5 @@
     ],
     "newNoticeCount": 17,
     "totalNoticeCount": 8121
-  },
-  {
-    "checkedAt": "2026-11-17T20:51:51.401Z",
-    "notices": [
-      {
-        "id": "software-1",
-        "title": "(~11/20, 17:00) 2026학년도 미래성장 장학생 선발 안내",
-        "url": "https://sw.jnu.ac.kr/bbs/sw/1038/1061029/artclView.do",
-        "author": "오승하",
-        "date": "2026-11-17",
-        "views": 52,
-        "sourceType": "department",
-        "sourceName": "소프트웨어공학과",
-        "category": "공지사항",
-        "isPinned": true
-      },
-      {
-        "id": "1032",
-        "title": "2026학년도 하반기 대학원 총장명예장학(CNU GS-PHF) 선발 안내",
-        "url": "https://bioenergy.jnu.ac.kr/bbs/bioenergy/3088/1061122/artclView.do",
-        "author": "바이오에너지공학과",
-        "date": "2026-11-17",
-        "views": 6,
-        "sourceType": "department",
-        "sourceName": "바이오에너지공학과",
-        "category": "공지사항",
-        "isPinned": false
-      }
-    ],
-    "newNoticeCount": 2,
-    "totalNoticeCount": 7441
   }
 ]
