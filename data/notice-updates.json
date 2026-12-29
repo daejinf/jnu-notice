@@ -1,5 +1,60 @@
 [
   {
+    "checkedAt": "2026-12-29T10:03:34.307Z",
+    "notices": [
+      {
+        "id": "philosophy-1",
+        "title": "(학술대회) 제3회 전남대학교 호남불교문화연구소 국제학술대회",
+        "url": "http://philos.jnu.ac.kr/bbs/philos/2261/1065115/artclView.do",
+        "author": "철학과",
+        "date": "2026-12-29",
+        "views": 3,
+        "sourceType": "department",
+        "sourceName": "철학과",
+        "category": "공지사항",
+        "isPinned": true
+      },
+      {
+        "id": "2766",
+        "title": "2027학년도 중등교사임용시험 2차시험(수업실연 및 적성면접 등) 대비 워크숍 안내",
+        "url": "https://engedu.jnu.ac.kr/bbs/engedu/2295/1065109/artclView.do",
+        "author": "영어교육과",
+        "date": "2026-12-29",
+        "views": 27,
+        "sourceType": "department",
+        "sourceName": "영어교육과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "1875",
+        "title": "2026 CNU 취업 현황 조사 및 취업 인증 챌린지 실시 안내(~1/31)",
+        "url": "https://ce.jnu.ac.kr/bbs/ce/2114/1065111/artclView.do",
+        "author": "관리자",
+        "date": "2026-12-29",
+        "views": 6,
+        "sourceType": "department",
+        "sourceName": "컴퓨터정보통신공학과",
+        "category": "공지사항",
+        "isPinned": false
+      },
+      {
+        "id": "4152",
+        "title": "[국방기술진흥연구소] 2026년 하반기 채용형인턴 모집 공고",
+        "url": "https://capd.jnu.ac.kr/Board/Board.aspx?BoardID=2&Mode=View&Seq=4152",
+        "author": "취업진로포털 공지사항",
+        "date": "2026-12-29",
+        "views": 0,
+        "sourceType": "center",
+        "sourceName": "취업진로포털 공지사항",
+        "category": "기관 공지",
+        "isPinned": false
+      }
+    ],
+    "newNoticeCount": 4,
+    "totalNoticeCount": 8219
+  },
+  {
     "checkedAt": "2026-12-29T08:09:08.768Z",
     "notices": [
       {
@@ -20468,48 +20523,5 @@
     ],
     "newNoticeCount": 25,
     "totalNoticeCount": 6751
-  },
-  {
-    "checkedAt": "2026-11-16T19:52:32.099Z",
-    "notices": [
-      {
-        "id": "576",
-        "title": "[11.25(수)] 전자컴퓨터공학부 전공 배정 설명회",
-        "url": "https://eceng.jnu.ac.kr/bbs/eceng/3287/1060988/artclView.do",
-        "author": "관리자",
-        "date": "2026-11-16",
-        "views": 38,
-        "sourceType": "department",
-        "sourceName": "전자컴퓨터공학부",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "577",
-        "title": "제3기 아우모비오(구 콘티넨탈 오토모티브 코리아) 스타 인턴십 프로그램 안내",
-        "url": "https://eceng.jnu.ac.kr/bbs/eceng/3287/1060989/artclView.do",
-        "author": "관리자",
-        "date": "2026-11-16",
-        "views": 26,
-        "sourceType": "department",
-        "sourceName": "전자컴퓨터공학부",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1030",
-        "title": "지역 내 혈액 확보를 위한 헌혈 행사 안내(11/18)",
-        "url": "https://bioenergy.jnu.ac.kr/bbs/bioenergy/3088/1060992/artclView.do",
-        "author": "바이오에너지공학과",
-        "date": "2026-11-16",
-        "views": 6,
-        "sourceType": "department",
-        "sourceName": "바이오에너지공학과",
-        "category": "공지사항",
-        "isPinned": false
-      }
-    ],
-    "newNoticeCount": 3,
-    "totalNoticeCount": 8118
   }
 ]
