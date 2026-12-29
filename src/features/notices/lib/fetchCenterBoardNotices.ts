@@ -20,7 +20,6 @@ const REQUEST_TIMEOUT_MS = 12000;
 type FetchCenterBoardNoticesOptions = {
   page?: number;
   maxPages?: number;
-  juiceFallbackUrl?: string;
   fetchImpl?: typeof fetch;
   onSourceError?: (sourceName: string, error: unknown) => void;
 };
@@ -987,7 +986,7 @@ function parseGenericDatedLinks(
   return sortNoticesByDate(dedupeNotices(notices));
 }
 
-export function parseCenterHtml(html: string, center: CenterBoardConfig) {
+function parseCenterHtml(html: string, center: CenterBoardConfig) {
   switch (center.engine) {
     case "sojoong-education":
       return parseSojoongEducationHtml(html, center);
@@ -1075,26 +1074,6 @@ export async function fetchCenterBoardNotices(
 ) {
   if (!center.enabled || !center.listUrl) {
     return [] as Notice[];
-  }
-
-  if (center.engine === "juice-main" && options.juiceFallbackUrl) {
-    try {
-      const direct = await fetchCenterByCustomEngine(center, options);
-      if (direct.length) return direct;
-    } catch (error) {
-      console.warn("[center-fetch] Retrying juice-semi from Seoul", error);
-    }
-    const response = await (options.fetchImpl ?? fetch)(options.juiceFallbackUrl, {
-      signal: AbortSignal.timeout(20_000),
-    });
-    if (!response.ok) throw new Error(`juice-semi fallback HTTP ${response.status}`);
-    const rows: Notice[] = await response.json();
-    if (!Array.isArray(rows) || !rows.length || rows.some(row =>
-      row.sourceName !== center.sourceName || row.sourceType !== center.sourceType ||
-      !row.url.startsWith(center.listUrl + "&") || !row.title || !row.date
-    )) throw new Error("Invalid juice-semi fallback data");
-    console.log(`[center-fetch] Recovered ${rows.length} juice-semi notices from Seoul`);
-    return rows;
   }
 
   if (

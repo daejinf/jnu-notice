@@ -68,10 +68,7 @@ export async function runNoticeCheck(fetchImpl = fetchNoticePage) {
     }),
     fetchMultipleCollegeBoardNotices(enabledCollegeBoardConfigs, options("college")),
     fetchMultipleDepartmentNotices(enabledDepartmentConfigs, options("department")),
-    fetchMultipleCenterBoardNotices(enabledCenterBoardConfigs, {
-      ...options("center"),
-      juiceFallbackUrl: process.env.JUICE_FALLBACK_URL,
-    }),
+    fetchMultipleCenterBoardNotices(enabledCenterBoardConfigs, options("center")),
   ]);
 
   const fetched = dedupeNotices(groups.flat());

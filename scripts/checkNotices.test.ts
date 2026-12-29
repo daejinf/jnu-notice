@@ -5,9 +5,6 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test, type TestContext } from "node:test";
 import { enabledDepartmentConfigs } from "@/features/notices/config/departments";
-import { enabledCenterBoardConfigs } from "@/features/notices/config/centerBoards";
-import { fetchCenterBoardNotices } from "@/features/notices/lib/fetchCenterBoardNotices";
-import { GET as getJuiceBoard } from "@/app/api/juice-semi/route";
 import { fetchNoticePage, NoticeNetworkOutage, runNoticeCheck } from "@/features/notices/server/runNoticeCheck";
 import { checkWithRecovery } from "./noticeRecovery";
 import { loadMyAlertsSnapshot } from "@/features/notices/server/myAlertsSnapshots";
@@ -58,25 +55,6 @@ test("site visits request one collection only when both deployment and main are 
   assert.ok(init);
   assert.equal(init.method, "POST");
   assert.deepEqual(JSON.parse(String(init.body)), { event_type: "notice-feed-stale" });
-});
-
-test("juice-semi recovers from an empty board and rejects empty fallback results", async (t) => {
-  const center = enabledCenterBoardConfigs.find(c => c.engine === "juice-main")!;
-  const juiceFallbackUrl = "https://example.org/api/juice-semi";
-  const html = '<li><a href="?menu=63&amp;mode=view&amp;no=188">New public notice</a>2026-12-28</li>';
-  const upstream = t.mock.method(globalThis, "fetch", async () => new Response(html));
-  const direct = await fetchCenterBoardNotices(center, { juiceFallbackUrl });
-  assert.equal(direct.length, 1);
-  assert.equal(upstream.mock.callCount(), 1);
-  const recovered = await fetchCenterBoardNotices(center, {
-    juiceFallbackUrl,
-    fetchImpl: async url => url === juiceFallbackUrl ? getJuiceBoard() : new Response(""),
-  });
-  assert.deepEqual(recovered, direct);
-  await assert.rejects(fetchCenterBoardNotices(center, {
-    juiceFallbackUrl,
-    fetchImpl: async url => url === juiceFallbackUrl ? Response.json([]) : new Response(""),
-  }), /Invalid juice-semi/);
 });
 
 test("a connection timeout gets one retry with a fresh deadline", async (t) => {
