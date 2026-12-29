@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T11:37:37.480Z",
+  "checkedAt": "2026-12-29T12:18:56.497Z",
   "scopes": {
     "lightsailk@gmail.com": {
       "notices": [
@@ -9,14 +9,14 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71441",
           "author": "인재양성실",
           "date": "2026-12-29",
-          "views": 105,
+          "views": 106,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "학사안내",
           "isPinned": false
         }
       ],
-      "fetchedAt": "2026-12-29T11:37:37.480Z",
+      "fetchedAt": "2026-12-29T12:18:56.497Z",
       "totalCount": 1,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-10-29T07:41:21.327Z"
@@ -72,6 +72,18 @@
           "isPinned": true
         },
         {
+          "id": "philosophy-1",
+          "title": "(학술대회) 제3회 전남대학교 호남불교문화연구소 국제학술대회",
+          "url": "http://philos.jnu.ac.kr/bbs/philos/2261/1065115/artclView.do",
+          "author": "철학과",
+          "date": "2026-12-29",
+          "views": 8,
+          "sourceType": "department",
+          "sourceName": "철학과",
+          "category": "공지사항",
+          "isPinned": true
+        },
+        {
           "id": "ethics-edu-1",
           "title": "2027학년도 1학기 대학직장 예비군 전입 신청 및 개인 정보 수정 안내",
           "url": "https://ethicsedu.jnu.ac.kr/bbs/ethicsedu/2304/1064951/artclView.do",
@@ -84,24 +96,12 @@
           "isPinned": true
         },
         {
-          "id": "philosophy-1",
-          "title": "(학술대회) 제3회 전남대학교 호남불교문화연구소 국제학술대회",
-          "url": "http://philos.jnu.ac.kr/bbs/philos/2261/1065115/artclView.do",
-          "author": "철학과",
-          "date": "2026-12-29",
-          "views": 6,
-          "sourceType": "department",
-          "sourceName": "철학과",
-          "category": "공지사항",
-          "isPinned": true
-        },
-        {
           "id": "71442",
           "title": "2026년도 제2회 전남대학교 대학회계9급(사무실무원) 채용시...",
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71442",
           "author": "총무과",
           "date": "2026-12-29",
-          "views": 261,
+          "views": 272,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "채용공고",
@@ -113,7 +113,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71443",
           "author": "글로컬랩",
           "date": "2026-12-29",
-          "views": 169,
+          "views": 176,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "채용공고",
@@ -125,7 +125,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71447",
           "author": "학생과",
           "date": "2026-12-29",
-          "views": 151,
+          "views": 166,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "장학안내",
@@ -137,7 +137,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71444",
           "author": "총무과",
           "date": "2026-12-29",
-          "views": 132,
+          "views": 138,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "채용공고",
@@ -149,7 +149,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71446",
           "author": "학생과",
           "date": "2026-12-29",
-          "views": 114,
+          "views": 116,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "장학안내",
@@ -161,7 +161,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71441",
           "author": "인재양성실",
           "date": "2026-12-29",
-          "views": 105,
+          "views": 106,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "학사안내",
@@ -197,7 +197,7 @@
           "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=2&key=71445",
           "author": "응용생물학과",
           "date": "2026-12-29",
-          "views": 71,
+          "views": 72,
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "채용공고",
@@ -209,9 +209,21 @@
           "url": "https://elec.jnu.ac.kr/bbs/elec/1204/1065051/artclView.do",
           "author": "관리자",
           "date": "2026-12-29",
-          "views": 71,
+          "views": 72,
           "sourceType": "department",
           "sourceName": "전기공학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "964",
+          "title": "2027년 식의약 청년체험단(약대생) 프로그램 신청 안내( ~ 2027년 1월 3일 까지)",
+          "url": "https://pharmacy.jnu.ac.kr/bbs/pharmacy/975/1065019/artclView.do",
+          "author": "이경만",
+          "date": "2026-12-29",
+          "views": 64,
+          "sourceType": "department",
+          "sourceName": "약학부",
           "category": "공지사항",
           "isPinned": false
         },
@@ -224,18 +236,6 @@
           "views": 56,
           "sourceType": "college",
           "sourceName": "약학대학",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "964",
-          "title": "2027년 식의약 청년체험단(약대생) 프로그램 신청 안내( ~ 2027년 1월 3일 까지)",
-          "url": "https://pharmacy.jnu.ac.kr/bbs/pharmacy/975/1065019/artclView.do",
-          "author": "이경만",
-          "date": "2026-12-29",
-          "views": 56,
-          "sourceType": "department",
-          "sourceName": "약학부",
           "category": "공지사항",
           "isPinned": false
         },
@@ -257,7 +257,7 @@
           "url": "https://engedu.jnu.ac.kr/bbs/engedu/2295/1065109/artclView.do",
           "author": "영어교육과",
           "date": "2026-12-29",
-          "views": 35,
+          "views": 37,
           "sourceType": "department",
           "sourceName": "영어교육과",
           "category": "공지사항",
@@ -300,27 +300,39 @@
           "isPinned": false
         },
         {
+          "id": "71448",
+          "title": "2026 전남대학교 동계 진로캠프 「나의 커리어.ZIP」 참여...",
+          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71448",
+          "author": "취업지원실",
+          "date": "2026-12-29",
+          "views": 22,
+          "sourceType": "school",
+          "sourceName": "전남대학교 본부",
+          "category": "취업정보",
+          "isPinned": false
+        },
+        {
           "id": "2596",
           "title": "2026학년도 전기(2027년 2월) 교원자격무시험검정 신청 안내",
           "url": "https://korean.jnu.ac.kr/bbs/korean/1637/1065056/artclView.do",
           "author": "국어국문학과",
           "date": "2026-12-29",
-          "views": 21,
+          "views": 22,
           "sourceType": "department",
           "sourceName": "국어국문학과",
           "category": "공지사항",
           "isPinned": false
         },
         {
-          "id": "71448",
-          "title": "2026 전남대학교 동계 진로캠프 「나의 커리어.ZIP」 참여...",
-          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71448",
-          "author": "취업지원실",
+          "id": "2599",
+          "title": "[채용공고] (주)나비촌 정규직 사원(연구원) 모집 공고",
+          "url": "https://foodsci.jnu.ac.kr/bbs/foodsci/678/1065097/artclView.do",
+          "author": "식품공학과",
           "date": "2026-12-29",
-          "views": 19,
-          "sourceType": "school",
-          "sourceName": "전남대학교 본부",
-          "category": "취업정보",
+          "views": 16,
+          "sourceType": "department",
+          "sourceName": "식품공학과",
+          "category": "공지사항",
           "isPinned": false
         },
         {
@@ -348,18 +360,6 @@
           "isPinned": false
         },
         {
-          "id": "2599",
-          "title": "[채용공고] (주)나비촌 정규직 사원(연구원) 모집 공고",
-          "url": "https://foodsci.jnu.ac.kr/bbs/foodsci/678/1065097/artclView.do",
-          "author": "식품공학과",
-          "date": "2026-12-29",
-          "views": 15,
-          "sourceType": "department",
-          "sourceName": "식품공학과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
           "id": "2597",
           "title": "2027학년도 1학기 부·복수(연계)·융합전공, 마이크로디그리 취소 신청 및 이수자 선발",
           "url": "https://korean.jnu.ac.kr/bbs/korean/1637/1065061/artclView.do",
@@ -372,6 +372,18 @@
           "isPinned": false
         },
         {
+          "id": "2476",
+          "title": "2027학년도 1학기 부/복수/연계/융합전공, 마이크로디그리 취소 신청 및 이수자 선발 안",
+          "url": "https://ell.jnu.ac.kr/bbs/ell/1592/1065067/artclView.do",
+          "author": "모혜정",
+          "date": "2026-12-29",
+          "views": 12,
+          "sourceType": "department",
+          "sourceName": "영어영문학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
           "id": "851",
           "title": "「2026학년도 취업특강 및 힐링클래스」운영 안내 새글",
           "url": "https://sea.jnu.ac.kr/bbs/sea/291/1065003/artclView.do",
@@ -380,18 +392,6 @@
           "views": 11,
           "sourceType": "college",
           "sourceName": "수산해양대학(여수)",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "6170",
-          "title": "2027년 Power Engineering School Winter Camp(35기) 참가",
-          "url": "https://archi.jnu.ac.kr/bbs/archi/1035/1065072/artclView.do",
-          "author": "건축학부",
-          "date": "2026-12-29",
-          "views": 11,
-          "sourceType": "department",
-          "sourceName": "건축학부",
           "category": "공지사항",
           "isPinned": false
         },
@@ -420,26 +420,14 @@
           "isPinned": false
         },
         {
-          "id": "2476",
-          "title": "2027학년도 1학기 부/복수/연계/융합전공, 마이크로디그리 취소 신청 및 이수자 선발 안",
-          "url": "https://ell.jnu.ac.kr/bbs/ell/1592/1065067/artclView.do",
-          "author": "모혜정",
+          "id": "6170",
+          "title": "2027년 Power Engineering School Winter Camp(35기) 참가",
+          "url": "https://archi.jnu.ac.kr/bbs/archi/1035/1065072/artclView.do",
+          "author": "건축학부",
           "date": "2026-12-29",
           "views": 11,
           "sourceType": "department",
-          "sourceName": "영어영문학과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "1875",
-          "title": "2026 CNU 취업 현황 조사 및 취업 인증 챌린지 실시 안내(~1/31)",
-          "url": "https://ce.jnu.ac.kr/bbs/ce/2114/1065111/artclView.do",
-          "author": "관리자",
-          "date": "2026-12-29",
-          "views": 9,
-          "sourceType": "department",
-          "sourceName": "컴퓨터정보통신공학과",
+          "sourceName": "건축학부",
           "category": "공지사항",
           "isPinned": false
         },
@@ -468,6 +456,42 @@
           "isPinned": false
         },
         {
+          "id": "1875",
+          "title": "2026 CNU 취업 현황 조사 및 취업 인증 챌린지 실시 안내(~1/31)",
+          "url": "https://ce.jnu.ac.kr/bbs/ce/2114/1065111/artclView.do",
+          "author": "관리자",
+          "date": "2026-12-29",
+          "views": 9,
+          "sourceType": "department",
+          "sourceName": "컴퓨터정보통신공학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "338",
+          "title": "[장학안내]2027학년도 1학기 학자금대출 신청 안내",
+          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065078/artclView.do",
+          "author": "농업경제학과",
+          "date": "2026-12-29",
+          "views": 8,
+          "sourceType": "department",
+          "sourceName": "농업경제학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "335",
+          "title": "[장학안내][DB김준기문화재단] '드림리더 장학생' 모집 안내",
+          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065075/artclView.do",
+          "author": "농업경제학과",
+          "date": "2026-12-29",
+          "views": 8,
+          "sourceType": "department",
+          "sourceName": "농업경제학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
           "id": "2475",
           "title": "2026학년도 동계 계절학기 학사 운영 사항 알림",
           "url": "https://ell.jnu.ac.kr/bbs/ell/1592/1065063/artclView.do",
@@ -480,22 +504,10 @@
           "isPinned": false
         },
         {
-          "id": "338",
-          "title": "[장학안내]2027학년도 1학기 학자금대출 신청 안내",
-          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065078/artclView.do",
-          "author": "농업경제학과",
-          "date": "2026-12-29",
-          "views": 7,
-          "sourceType": "department",
-          "sourceName": "농업경제학과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "335",
-          "title": "[장학안내][DB김준기문화재단] '드림리더 장학생' 모집 안내",
-          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065075/artclView.do",
-          "author": "농업경제학과",
+          "id": "337",
+          "title": "[장학안내][우양재단] 2027년 우양재단 마루ㆍ나래ㆍ다솜 장학생 모집 안내",
+          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065077/artclView.do",
+          "author": "농업경제학",
           "date": "2026-12-29",
           "views": 7,
           "sourceType": "department",
@@ -512,30 +524,6 @@
           "views": 7,
           "sourceType": "department",
           "sourceName": "국어교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "533",
-          "title": "[공모전] [종로구의회] 「종로구의회 홍보캐릭터 공모전」 안내 새글",
-          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1065050/artclView.do",
-          "author": "김영준",
-          "date": "2026-12-29",
-          "views": 6,
-          "sourceType": "college",
-          "sourceName": "예술대학",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "337",
-          "title": "[장학안내][우양재단] 2027년 우양재단 마루ㆍ나래ㆍ다솜 장학생 모집 안내",
-          "url": "https://ae.jnu.ac.kr/bbs/ae/430/1065077/artclView.do",
-          "author": "농업경제학",
-          "date": "2026-12-29",
-          "views": 6,
-          "sourceType": "department",
-          "sourceName": "농업경제학과",
           "category": "공지사항",
           "isPinned": false
         },
@@ -560,6 +548,18 @@
           "views": 6,
           "sourceType": "department",
           "sourceName": "농업경제학과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "533",
+          "title": "[공모전] [종로구의회] 「종로구의회 홍보캐릭터 공모전」 안내 새글",
+          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1065050/artclView.do",
+          "author": "김영준",
+          "date": "2026-12-29",
+          "views": 6,
+          "sourceType": "college",
+          "sourceName": "예술대학",
           "category": "공지사항",
           "isPinned": false
         },
@@ -958,7 +958,7 @@
           "isPinned": false
         }
       ],
-      "fetchedAt": "2026-12-29T11:37:37.480Z",
+      "fetchedAt": "2026-12-29T12:18:56.497Z",
       "totalCount": 76,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-05-24T06:27:01.584Z"
