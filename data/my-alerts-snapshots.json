@@ -1,38 +1,51 @@
 {
-  "checkedAt": "2026-12-29T01:40:05.460Z",
+  "checkedAt": "2026-12-29T02:22:48.034Z",
   "scopes": {
     "lightsailk@gmail.com": {
-      "notices": [],
-      "fetchedAt": "2026-12-29T01:40:05.460Z",
-      "totalCount": 0,
+      "notices": [
+        {
+          "id": "71441",
+          "title": "2027학년도 전기(3차) 일반대학원 입학전형 모집요강 공고",
+          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71441",
+          "author": "인재양성실",
+          "date": "2026-12-29",
+          "views": 2,
+          "sourceType": "school",
+          "sourceName": "전남대학교 본부",
+          "category": "학사안내",
+          "isPinned": false
+        }
+      ],
+      "fetchedAt": "2026-12-29T02:22:48.034Z",
+      "totalCount": 1,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-10-29T07:41:21.327Z"
     },
     "passionate1114@gmail.com": {
       "notices": [
         {
+          "id": "biotech-1",
+          "title": "2027년 1월 지정폐기물 처리 신청 (~1/5(화요일)까지 주세요)",
+          "url": "https://bte.jnu.ac.kr/bbs/bte/1824/1064955/artclView.do",
+          "author": "허수진",
+          "date": "2026-12-29",
+          "views": 2,
+          "sourceType": "department",
+          "sourceName": "생물공학과",
+          "category": "공지사항",
+          "isPinned": true
+        },
+        {
           "id": "ethics-edu-1",
           "title": "2027학년도 1학기 대학직장 예비군 전입 신청 및 개인 정보 수정 안내",
           "url": "https://ethicsedu.jnu.ac.kr/bbs/ethicsedu/2304/1064951/artclView.do",
           "author": "임용태",
           "date": "2026-12-29",
-          "views": 0,
+          "views": 2,
           "sourceType": "department",
           "sourceName": "윤리교육과",
           "category": "공지사항",
           "isPinned": true
-        },
-        {
-          "id": "2422",
-          "title": "2027학년도 임용 시험 1차 합격자 학과실 연락요망",
-          "url": "https://koredu.jnu.ac.kr/bbs/koredu/2290/1064937/artclView.do",
-          "author": "송혜종",
-          "date": "2026-12-29",
-          "views": 13,
-          "sourceType": "department",
-          "sourceName": "국어교육과",
-          "category": "공지사항",
-          "isPinned": false
         },
         {
           "id": "2419",
@@ -40,10 +53,82 @@
           "url": "https://koredu.jnu.ac.kr/bbs/koredu/2290/1064932/artclView.do",
           "author": "송혜종",
           "date": "2026-12-29",
-          "views": 13,
+          "views": 22,
           "sourceType": "department",
           "sourceName": "국어교육과",
           "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "2422",
+          "title": "2027학년도 임용 시험 1차 합격자 학과실 연락요망",
+          "url": "https://koredu.jnu.ac.kr/bbs/koredu/2290/1064937/artclView.do",
+          "author": "송혜종",
+          "date": "2026-12-29",
+          "views": 18,
+          "sourceType": "department",
+          "sourceName": "국어교육과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "1064953",
+          "title": "2026학년도 인문대학 진로취업 계획서 공모전 결과 안내",
+          "url": "https://human.jnu.ac.kr/bbs/human/1819/1064953/artclView.do",
+          "author": "이선헌",
+          "date": "2026-12-29",
+          "views": 16,
+          "sourceType": "college",
+          "sourceName": "인문대학",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "837",
+          "title": "2026학년도 인문대학 진로취업 계획서 공모전 결과 안내 새글",
+          "url": "https://human.jnu.ac.kr/bbs/human/1819/1064953/artclView.do",
+          "author": "이선헌",
+          "date": "2026-12-29",
+          "views": 16,
+          "sourceType": "college",
+          "sourceName": "인문대학",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "1064948",
+          "title": "[수시모집] 2027학년도 수시모집 등록포기 안내",
+          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1064948/artclView.do",
+          "author": "김영준",
+          "date": "2026-12-29",
+          "views": 4,
+          "sourceType": "college",
+          "sourceName": "예술대학",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "532",
+          "title": "[수시모집] 2027학년도 수시모집 등록포기 안내 새글",
+          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1064948/artclView.do",
+          "author": "김영준",
+          "date": "2026-12-29",
+          "views": 4,
+          "sourceType": "college",
+          "sourceName": "예술대학",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "71441",
+          "title": "2027학년도 전기(3차) 일반대학원 입학전형 모집요강 공고",
+          "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=1&key=71441",
+          "author": "인재양성실",
+          "date": "2026-12-29",
+          "views": 2,
+          "sourceType": "school",
+          "sourceName": "전남대학교 본부",
+          "category": "학사안내",
           "isPinned": false
         },
         {
@@ -79,30 +164,6 @@
           "views": 1,
           "sourceType": "department",
           "sourceName": "유아교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "1064948",
-          "title": "[수시모집] 2027학년도 수시모집 등록포기 안내",
-          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1064948/artclView.do",
-          "author": "김영준",
-          "date": "2026-12-29",
-          "views": 0,
-          "sourceType": "college",
-          "sourceName": "예술대학",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "532",
-          "title": "[수시모집] 2027학년도 수시모집 등록포기 안내 새글",
-          "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1064948/artclView.do",
-          "author": "김영준",
-          "date": "2026-12-29",
-          "views": 0,
-          "sourceType": "college",
-          "sourceName": "예술대학",
           "category": "공지사항",
           "isPinned": false
         },
@@ -453,8 +514,8 @@
           "isPinned": false
         }
       ],
-      "fetchedAt": "2026-12-29T01:40:05.460Z",
-      "totalCount": 35,
+      "fetchedAt": "2026-12-29T02:22:48.034Z",
+      "totalCount": 39,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-05-24T06:27:01.584Z"
     }
