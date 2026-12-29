@@ -10,6 +10,7 @@ import { checkWithRecovery } from "./noticeRecovery";
 import { loadMyAlertsSnapshot } from "@/features/notices/server/myAlertsSnapshots";
 import { loadFeedNotices } from "@/features/notices/server/noticeStorage";
 import { requestNoticeRefresh } from "@/features/notices/server/noticeRefresh";
+import { getNoticeIdentity } from "@/features/notices/server/noticeIdentity";
 import { writeJsonFile } from "@/features/notices/server/storagePath";
 import type { Notice } from "@/types/notice";
 
@@ -57,6 +58,14 @@ test("site visits request one collection only when both deployment and main are 
   assert.deepEqual(JSON.parse(String(init.body)), { event_type: "notice-feed-stale" });
 });
 
+test("school pagination does not re-announce a known article", () => {
+  const id = (page: number, key: number) => getNoticeIdentity({
+    url: `https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=${page}&key=${key}`,
+  } as Notice);
+  assert.equal(id(1, 71446), id(2, 71446));
+  assert.notEqual(id(1, 71446), id(1, 71448));
+});
+
 test("a connection timeout gets one retry with a fresh deadline", async (t) => {
   const signals: AbortSignal[] = [];
   t.mock.method(globalThis, "fetch", async (_url: string, init: RequestInit) => {
@@ -79,6 +88,27 @@ test("empty HTML is still a failure and leaves all snapshots untouched", async (
   await assert.rejects(checkWithRecovery(() => runNoticeCheck(async () => new Response(""))), /No notices collected/);
   assert.deepEqual(await readdir(dir), ["feed-notices.json"]);
   assert.equal((await loadFeedNotices())?.checkedAt, "previous");
+});
+
+test("a reachable school page cannot mask widespread timeouts or advance the feed", async (t) => {
+  const dir = await isolateStorage(t);
+  process.env.NOTICE_ATTEMPT = "initial";
+  process.env.GITHUB_OUTPUT = join(dir, "output");
+  t.mock.method(console, "error", () => {});
+  const warnings = t.mock.method(console, "warn", () => {});
+  const result = await checkWithRecovery(() => runNoticeCheck(async url => {
+    if (new URL(String(url)).hostname === "www.jnu.ac.kr") {
+      return new Response(`<table><tr><td>2</td><td><a href="?key=2">Fresh</a></td>
+        <td>Test</td><td>2026-12-29</td><td>3</td></tr></table>`);
+    }
+    if (enabledDepartmentConfigs.some(d => new URL(d.noticeUrl).host === new URL(String(url)).host)) {
+      throw new TypeError("fetch failed", { cause: { code: "UND_ERR_CONNECT_TIMEOUT" } });
+    }
+    return new Response("");
+  }));
+  assert.equal(result, "retry");
+  assert.match(warnings.mock.calls[0].arguments[0], /fresh runner/);
+  assert.deepEqual(await readdir(dir), []);
 });
 
 test("all boards time out: CLI requests a fresh runner and exits even with a lingering handle", async (t) => {

@@ -72,12 +72,13 @@ export async function runNoticeCheck(fetchImpl = fetchNoticePage) {
   ]);
 
   const fetched = dedupeNotices(groups.flat());
+  const sourceCount = 1 + enabledCollegeBoardConfigs.length +
+    enabledDepartmentConfigs.length + enabledCenterBoardConfigs.length;
+  // A few reachable boards must not mark a widespread outage as a fresh feed.
+  if (networkFailures * 2 >= sourceCount) {
+    throw new NoticeNetworkOutage(`Network requests failed for ${networkFailures}/${sourceCount} notice sources.`);
+  }
   if (!fetched.length) {
-    const sourceCount = 1 + enabledCollegeBoardConfigs.length +
-      enabledDepartmentConfigs.length + enabledCenterBoardConfigs.length;
-    if (networkFailures === sourceCount) {
-      throw new NoticeNetworkOutage(`Network requests failed for all ${sourceCount} notice sources.`);
-    }
     throw new Error("No notices collected. Preserving the previous feed and check time.");
   }
 

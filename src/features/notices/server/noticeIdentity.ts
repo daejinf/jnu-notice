@@ -26,6 +26,9 @@ function normalizeUrl(rawUrl: string) {
     const entries = [...parsedUrl.searchParams.entries()].sort(([a], [b]) => a.localeCompare(b));
 
     for (const [key, value] of entries) {
+      // Moving to the next results page does not change a school article's key.
+      if (key === "page" && parsedUrl.hostname === "www.jnu.ac.kr" &&
+          parsedUrl.searchParams.has("boardID") && parsedUrl.searchParams.has("key")) continue;
       if (IGNORED_QUERY_PARAMS.has(key.toLowerCase())) {
         continue;
       }
