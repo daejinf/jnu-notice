@@ -1,5 +1,11 @@
 [
   {
+    "checkedAt": "2026-12-30T19:29:51.274Z",
+    "notices": [],
+    "newNoticeCount": 0,
+    "totalNoticeCount": 8220
+  },
+  {
     "checkedAt": "2026-12-30T11:49:32.862Z",
     "notices": [
       {
@@ -19159,62 +19165,5 @@
     ],
     "newNoticeCount": 13,
     "totalNoticeCount": 7649
-  },
-  {
-    "checkedAt": "2026-11-19T18:40:43.787Z",
-    "notices": [
-      {
-        "id": "3830",
-        "title": "[조기마감] 2026 강점탐색 집단상담 『자기탐색과 강점브랜딩 프로그램(6회차)』",
-        "url": "https://capd.jnu.ac.kr/RecrProgram/RegProgram6.aspx?Mode=View&Seq=3830",
-        "author": "취업진로포털 취업프로그램",
-        "date": "2026-11-20",
-        "views": 0,
-        "sourceType": "center",
-        "sourceName": "취업진로포털 취업프로그램",
-        "category": "취업프로그램",
-        "isPinned": false,
-        "statusLabel": "D-DAY",
-        "statusKind": "deadline"
-      },
-      {
-        "id": "horticulture-1",
-        "title": "[대학원] 2026학년도 전기(2027년 2월 졸업) 청구논문 <심사서류> 안내",
-        "url": "https://hort.jnu.ac.kr/bbs/hort/441/1061334/artclView.do",
-        "author": "대학",
-        "date": "2026-11-19",
-        "views": 16,
-        "sourceType": "department",
-        "sourceName": "원예생명공학과",
-        "category": "공지사항",
-        "isPinned": true
-      },
-      {
-        "id": "1061272",
-        "title": "[대학생활] [외교부] 청년 해외안전여행 홍보물 안내",
-        "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1061272/artclView.do",
-        "author": "김영준",
-        "date": "2026-11-19",
-        "views": 9,
-        "sourceType": "college",
-        "sourceName": "예술대학",
-        "category": "공지사항",
-        "isPinned": false
-      },
-      {
-        "id": "1061257",
-        "title": "[대학생활] <징검다리 상담교수> 상담 신청 안내",
-        "url": "https://arts.jnu.ac.kr/bbs/arts/2215/1061257/artclView.do",
-        "author": "김영준",
-        "date": "2026-11-19",
-        "views": 7,
-        "sourceType": "college",
-        "sourceName": "예술대학",
-        "category": "공지사항",
-        "isPinned": false
-      }
-    ],
-    "newNoticeCount": 4,
-    "totalNoticeCount": 8122
   }
 ]
