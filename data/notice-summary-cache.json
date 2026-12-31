@@ -2397,5 +2397,67 @@
       "attachmentAnalysisState": "complete"
     },
     "expiresAt": 1796056365444
+  },
+  "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5&bbsMode=view&page=3&key=71449::v10": {
+    "value": {
+      "summary": "전남대학교 학생을 대상으로 AI 창의융합 Design Camp 참가자를 추가 모집합니다. 2027년 1월 5일부터 6일까지 1박 2일간 남원 스위트호텔에서 진행되며, 선착순 20명을 모집합니다. 구글폼으로 2026년 12월 31일 16시까지 접수해야 합니다.",
+      "bullets": [
+        "행사명: AI 창의융합 Design Camp",
+        "일시: 2027. 1. 5.(화) ~ 1. 6.(수), 1박 2일",
+        "장소: 남원 스위트호텔",
+        "대상: 전남대학교 학생 누구나 (선착순 20명)",
+        "주요내용: AI 활용 창의적 문제 발견과 해결, 프로토타입 제작 (바이브코딩 활용 앱 개발)",
+        "접수마감: 2026.12.31 16시까지"
+      ],
+      "targetAudience": "전남대학교 학생 누구나 (선착순 20명)",
+      "deadline": "2026.12.31 16시까지 접수 마감",
+      "actionItems": [
+        "구글폼을 통해 참가 신청서 제출",
+        "접수 마감 전까지 신청 완료"
+      ],
+      "benefits": [
+        "왕복 버스 제공",
+        "숙식 제공",
+        "수료증 제공",
+        "자계부 점수 부여"
+      ],
+      "requiredDocuments": [
+        "명시되지 않음"
+      ],
+      "contact": "062-530-5080 (창업교육혁신선도대학사업단)",
+      "caution": "선착순 20명 모집으로 조기 마감될 수 있으니 서둘러 신청해야 합니다.",
+      "calendarItems": [
+        {
+          "label": "AI 창의융합 Design Camp",
+          "eventType": "apply_deadline",
+          "eventDate": "2026.12.31(목)",
+          "startAt": "명시되지 않음",
+          "endAt": "2026.12.31(목)",
+          "when": "2026.12.31(목) 16시까지",
+          "note": "참가 신청 마감일"
+        },
+        {
+          "label": "AI 창의융합 Design Camp",
+          "eventType": "program_start",
+          "eventDate": "2027.01.05(화)",
+          "startAt": "2027.01.05(화)",
+          "endAt": "2027.01.06(수)",
+          "when": "2027.01.05(화) ~ 2027.01.06(수)",
+          "note": "캠프 시작일 (1박 2일)"
+        }
+      ],
+      "actionLinks": [
+        {
+          "label": "참가 신청 구글폼",
+          "url": "https://forms.gle/ozLiyonfSDypL61t6",
+          "note": "온라인 참가 신청서 제출"
+        }
+      ],
+      "attachments": [],
+      "sourceTitle": "[모집공고]AI 창의융합 Design Camp 참가자 추가 모집",
+      "extractedAt": "2026-12-31T08:01:36.275Z",
+      "attachmentAnalysisState": "complete"
+    },
+    "expiresAt": 1799308896436
   }
 }
