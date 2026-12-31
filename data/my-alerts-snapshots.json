@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-31T02:50:24.010Z",
+  "checkedAt": "2026-12-31T05:27:51.089Z",
   "scopes": {
     "lightsailk@gmail.com": {
       "notices": [],
-      "fetchedAt": "2026-12-31T02:50:24.010Z",
+      "fetchedAt": "2026-12-31T05:27:51.089Z",
       "totalCount": 0,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-10-29T07:41:21.327Z"
@@ -12,15 +12,39 @@
       "notices": [
         {
           "id": "mechanical-1",
-          "title": "[대학원 입시] 2027학년도 전기(3차) 일반대학원 신입생 모집요강 안내 및 주요일정",
-          "url": "https://mech.jnu.ac.kr/bbs/mech/2038/1065281/artclView.do",
+          "title": "[전공배정] 3학년 2학기 진입자부터 전공배정/변경 신청서 제출 안내 (~'27.1.15..금)",
+          "url": "https://mech.jnu.ac.kr/bbs/mech/2038/1065288/artclView.do",
           "author": "신혜경",
           "date": "2026-12-31",
-          "views": 0,
+          "views": 73,
           "sourceType": "department",
           "sourceName": "기계공학부",
           "category": "공지사항",
           "isPinned": true
+        },
+        {
+          "id": "mechanical-2",
+          "title": "[대학원 입시] 2027학년도 전기(3차) 일반대학원 신입생 모집요강 안내 및 주요일정",
+          "url": "https://mech.jnu.ac.kr/bbs/mech/2038/1065281/artclView.do",
+          "author": "신혜경",
+          "date": "2026-12-31",
+          "views": 23,
+          "sourceType": "department",
+          "sourceName": "기계공학부",
+          "category": "공지사항",
+          "isPinned": true
+        },
+        {
+          "id": "2429",
+          "title": "2026학년도 전기(2027년 2월 졸업예정) 석·박사 학위논문 제출 안내",
+          "url": "https://koredu.jnu.ac.kr/bbs/koredu/2290/1065292/artclView.do",
+          "author": "송혜종",
+          "date": "2026-12-31",
+          "views": 26,
+          "sourceType": "department",
+          "sourceName": "국어교육과",
+          "category": "공지사항",
+          "isPinned": false
         },
         {
           "id": "71455",
@@ -35,26 +59,74 @@
           "isPinned": false
         },
         {
-          "id": "2429",
-          "title": "2026학년도 전기(2027년 2월 졸업예정) 석·박사 학위논문 제출 안내",
-          "url": "https://koredu.jnu.ac.kr/bbs/koredu/2290/1065292/artclView.do",
-          "author": "송혜종",
-          "date": "2026-12-31",
-          "views": 18,
-          "sourceType": "department",
-          "sourceName": "국어교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
           "id": "3101",
           "title": "2027학년도 1학기 부·복수(연계)·융합전공, 마이크로디그리 취소 신청 및 이수자 선발",
           "url": "https://sbst.jnu.ac.kr/bbs/sbst/1522/1065333/artclView.do",
           "author": "생명과학기술학부",
           "date": "2026-12-31",
-          "views": 1,
+          "views": 13,
           "sourceType": "department",
           "sourceName": "생명과학기술학부",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "235",
+          "title": "[기타공지] 전남대학교 「찾아가는 지역민 AI 활용 교육」 안내 새글",
+          "url": "https://education.jnu.ac.kr/bbs/education/2275/1065294/artclView.do",
+          "author": "사범대학",
+          "date": "2026-12-31",
+          "views": 11,
+          "sourceType": "college",
+          "sourceName": "사범대학",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "502",
+          "title": "광주캠퍼스 북문 개방 운영 안내",
+          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065324/artclView.do",
+          "author": "정지훈",
+          "date": "2026-12-31",
+          "views": 2,
+          "sourceType": "department",
+          "sourceName": "체육교육과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "505",
+          "title": "2027학년도 1학기 타 대학교(경상국립대) 교류수학 안내(학부 및 대학원)",
+          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065327/artclView.do",
+          "author": "정지훈",
+          "date": "2026-12-31",
+          "views": 1,
+          "sourceType": "department",
+          "sourceName": "체육교육과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "504",
+          "title": "2027학년도 1학기 타 대학교(서울대) 교류수학 안내(학부 및 대학원)",
+          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065326/artclView.do",
+          "author": "정지훈",
+          "date": "2026-12-31",
+          "views": 1,
+          "sourceType": "department",
+          "sourceName": "체육교육과",
+          "category": "공지사항",
+          "isPinned": false
+        },
+        {
+          "id": "503",
+          "title": "전남대 주관, 「찾아가는 지역민 AI 활용 교육」안내",
+          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065325/artclView.do",
+          "author": "정지훈",
+          "date": "2026-12-31",
+          "views": 1,
+          "sourceType": "department",
+          "sourceName": "체육교육과",
           "category": "공지사항",
           "isPinned": false
         },
@@ -68,54 +140,6 @@
           "sourceType": "school",
           "sourceName": "전남대학교 본부",
           "category": "취업정보",
-          "isPinned": false
-        },
-        {
-          "id": "505",
-          "title": "2027학년도 1학기 타 대학교(경상국립대) 교류수학 안내(학부 및 대학원)",
-          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065327/artclView.do",
-          "author": "정지훈",
-          "date": "2026-12-31",
-          "views": 0,
-          "sourceType": "department",
-          "sourceName": "체육교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "504",
-          "title": "2027학년도 1학기 타 대학교(서울대) 교류수학 안내(학부 및 대학원)",
-          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065326/artclView.do",
-          "author": "정지훈",
-          "date": "2026-12-31",
-          "views": 0,
-          "sourceType": "department",
-          "sourceName": "체육교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "503",
-          "title": "전남대 주관, 「찾아가는 지역민 AI 활용 교육」안내",
-          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065325/artclView.do",
-          "author": "정지훈",
-          "date": "2026-12-31",
-          "views": 0,
-          "sourceType": "department",
-          "sourceName": "체육교육과",
-          "category": "공지사항",
-          "isPinned": false
-        },
-        {
-          "id": "502",
-          "title": "광주캠퍼스 북문 개방 운영 안내",
-          "url": "https://physicaledu.jnu.ac.kr/bbs/physicaledu/2320/1065324/artclView.do",
-          "author": "정지훈",
-          "date": "2026-12-31",
-          "views": 0,
-          "sourceType": "department",
-          "sourceName": "체육교육과",
-          "category": "공지사항",
           "isPinned": false
         },
         {
@@ -235,9 +259,9 @@
           "statusKind": "deadline"
         },
         {
-          "id": "3852",
-          "title": "[3학년, 4학년] 2026학년도 동계 「채용 합격 마스터 취업캠프」 참여자 모집(기참여자 참여 제한)",
-          "url": "https://capd.jnu.ac.kr/RecrProgram/RegProgram.aspx?Mode=View&Seq=3852",
+          "id": "3862",
+          "title": "2026년 글로컬대학사업 「2027 빅데이터분석기사 필기 정복」",
+          "url": "https://capd.jnu.ac.kr/RecrProgram/RegProgram6.aspx?Mode=View&Seq=3862",
           "author": "취업진로포털 취업프로그램",
           "date": "2026-12-31",
           "views": 0,
@@ -245,12 +269,12 @@
           "sourceName": "취업진로포털 취업프로그램",
           "category": "취업프로그램",
           "isPinned": false,
-          "statusLabel": "D-8",
+          "statusLabel": "D-12",
           "statusKind": "deadline"
         },
         {
           "id": "3856",
-          "title": "2026 지역 문제 해결을 위한 웹 개발 PBL 과정",
+          "title": "2026 지역 문제 해결을 위한 웹앱 플랫폼 개발 PBL 과정",
           "url": "https://capd.jnu.ac.kr/RecrProgram/RegProgram6.aspx?Mode=View&Seq=3856",
           "author": "취업진로포털 취업프로그램",
           "date": "2026-12-31",
@@ -523,8 +547,8 @@
           "isPinned": false
         }
       ],
-      "fetchedAt": "2026-12-31T02:50:24.010Z",
-      "totalCount": 41,
+      "fetchedAt": "2026-12-31T05:27:51.089Z",
+      "totalCount": 43,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-05-24T06:27:01.584Z"
     }
