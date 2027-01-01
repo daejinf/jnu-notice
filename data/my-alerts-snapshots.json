@@ -1,15 +1,27 @@
 {
-  "checkedAt": "2027-01-01T02:43:20.061Z",
+  "checkedAt": "2027-01-01T10:17:45.709Z",
   "scopes": {
     "lightsailk@gmail.com": {
       "notices": [],
-      "fetchedAt": "2027-01-01T02:43:20.061Z",
+      "fetchedAt": "2027-01-01T10:17:45.709Z",
       "totalCount": 0,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-10-29T07:41:21.327Z"
     },
     "passionate1114@gmail.com": {
       "notices": [
+        {
+          "id": "2767",
+          "title": "2027학년도 1학기 우선 선발 장학 대상자(법정장학 및 복지장학 등) 제출 안내",
+          "url": "https://engedu.jnu.ac.kr/bbs/engedu/2295/1065451/artclView.do",
+          "author": "영어교육과",
+          "date": "2027-01-01",
+          "views": 19,
+          "sourceType": "department",
+          "sourceName": "영어교육과",
+          "category": "공지사항",
+          "isPinned": false
+        },
         {
           "id": "3857",
           "title": "[재학생 및 졸업생]직무가 읽히는 자소서:AI활용 2일 특강",
@@ -355,8 +367,8 @@
           "isPinned": false
         }
       ],
-      "fetchedAt": "2027-01-01T02:43:20.061Z",
-      "totalCount": 27,
+      "fetchedAt": "2027-01-01T10:17:45.709Z",
+      "totalCount": 28,
       "hasPreferences": true,
       "preferencesUpdatedAt": "2026-05-24T06:27:01.584Z"
     }
