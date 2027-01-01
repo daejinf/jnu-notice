@@ -1,5 +1,11 @@
 [
   {
+    "checkedAt": "2027-01-01T18:32:32.085Z",
+    "notices": [],
+    "newNoticeCount": 0,
+    "totalNoticeCount": 8145
+  },
+  {
     "checkedAt": "2027-01-01T10:17:46.383Z",
     "notices": [
       {
@@ -18305,38 +18311,5 @@
     ],
     "newNoticeCount": 28,
     "totalNoticeCount": 8123
-  },
-  {
-    "checkedAt": "2026-11-23T22:15:55.186Z",
-    "notices": [
-      {
-        "id": "3819",
-        "title": "[★일정변경] 2026년 글로컬대학사업 「(직무부트캠프) 현직자와의 AI 토크토크(2차)」",
-        "url": "https://capd.jnu.ac.kr/RecrProgram/RegProgram6.aspx?Mode=View&Seq=3819",
-        "author": "취업진로포털 취업프로그램",
-        "date": "2026-11-24",
-        "views": 0,
-        "sourceType": "center",
-        "sourceName": "취업진로포털 취업프로그램",
-        "category": "취업프로그램",
-        "isPinned": false,
-        "statusLabel": "D-DAY",
-        "statusKind": "deadline"
-      },
-      {
-        "id": "1000",
-        "title": "세종/대전 연구기관 현장탐방 프로그램 참가자 모집(전공무관, 12월 3일 ~ 4일) 새글",
-        "url": "https://cba.jnu.ac.kr/bbs/cba/1615/1061733/artclView.do",
-        "author": "관리자",
-        "date": "2026-11-23",
-        "views": 23,
-        "sourceType": "college",
-        "sourceName": "경영대학",
-        "category": "공지사항",
-        "isPinned": false
-      }
-    ],
-    "newNoticeCount": 2,
-    "totalNoticeCount": 8120
   }
 ]
